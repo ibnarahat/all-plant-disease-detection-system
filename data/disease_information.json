@@ -1,0 +1,1314 @@
+{
+  "_about": "Disease knowledge base. Separate from the model: add or edit entries without retraining. Each class folder 'Plant___Disease' is matched to an entry by plant (or plant alias) + disease (or alias), ignoring case, spaces and punctuation. General guidance only: always follow local regulations, product labels and advice from your agricultural extension service. Bangla text for each entry is in its 'bn' object; Bangla plant names in 'plant_names_bn'.",
+  "version": "1.1",
+  "plant_aliases": {
+    "Corn": [
+      "Corn_(maize)",
+      "Corn (maize)",
+      "Maize"
+    ],
+    "Pepper": [
+      "Pepper,_bell",
+      "Pepper bell",
+      "Bell pepper",
+      "Capsicum",
+      "Chilli"
+    ],
+    "Cherry": [
+      "Cherry_(including_sour)",
+      "Cherry including sour",
+      "Sour cherry"
+    ],
+    "Citrus": [
+      "Orange",
+      "Lemon",
+      "Lime",
+      "Mandarin",
+      "Grapefruit"
+    ],
+    "Squash": [
+      "Pumpkin",
+      "Zucchini"
+    ],
+    "Rice": [
+      "Paddy"
+    ]
+  },
+  "plant_names_bn": {
+    "Apple": "আপেল",
+    "Blueberry": "ব্লুবেরি",
+    "Cherry": "চেরি",
+    "Corn": "ভুট্টা",
+    "Grape": "আঙুর",
+    "Citrus": "লেবুজাতীয় ফল (কমলা/লেবু)",
+    "Peach": "পিচ",
+    "Pepper": "ক্যাপসিকাম (মিষ্টি মরিচ)",
+    "Potato": "আলু",
+    "Raspberry": "রাস্পবেরি",
+    "Soybean": "সয়াবিন",
+    "Squash": "স্কোয়াশ (কুমড়াজাতীয়)",
+    "Strawberry": "স্ট্রবেরি",
+    "Tomato": "টমেটো",
+    "Rice": "ধান",
+    "Wheat": "গম",
+    "Cotton": "তুলা",
+    "Sugarcane": "আখ",
+    "Mango": "আম",
+    "Banana": "কলা",
+    "Guava": "পেয়ারা"
+  },
+  "healthy_template": {
+    "symptoms": "No disease symptoms detected. The leaf shows the normal colour, shape and texture expected for a healthy {plant} plant.",
+    "causes": "Not applicable. The plant appears healthy.",
+    "treatment": "No treatment needed. Keep monitoring the crop regularly, because early symptoms can be very small.",
+    "prevention": "Keep good field hygiene, balanced fertilisation and watering, adequate spacing for air flow, and scout {plant} plants weekly, especially after rain or humid weather."
+  },
+  "healthy_template_bn": {
+    "symptoms": "কোনো রোগের লক্ষণ পাওয়া যায়নি। পাতার রং, আকার ও গঠন একটি সুস্থ {plant} গাছের মতোই স্বাভাবিক।",
+    "causes": "প্রযোজ্য নয়। গাছটি সুস্থ বলে মনে হচ্ছে।",
+    "treatment": "কোনো চিকিৎসার প্রয়োজন নেই। নিয়মিত ফসল পর্যবেক্ষণ চালিয়ে যান, কারণ রোগের শুরুর লক্ষণ খুব ছোট হতে পারে।",
+    "prevention": "মাঠ পরিষ্কার রাখুন, সুষম সার ও সেচ দিন, বাতাস চলাচলের জন্য গাছের মধ্যে যথেষ্ট দূরত্ব রাখুন, এবং বিশেষ করে বৃষ্টি বা স্যাঁতসেঁতে আবহাওয়ার পরে প্রতি সপ্তাহে {plant} গাছ পরীক্ষা করুন।"
+  },
+  "diseases": [
+    {
+      "plant": "Apple",
+      "disease": "Apple scab",
+      "aliases": [
+        "Apple_scab",
+        "Scab"
+      ],
+      "pathogen": "Fungus: Venturia inaequalis",
+      "symptoms": "Olive-green to brown, velvety spots on leaves that later turn dark and may cause leaves to curl, yellow and drop early. Fruit develops dark, corky, sometimes cracked scabs.",
+      "causes": "The fungus survives winter in fallen infected leaves. In spring, rain releases spores that infect young leaves and fruit during long wet periods in cool-to-mild weather.",
+      "treatment": "Remove badly infected leaves and fruit. Protectant or systemic fungicides registered for apple scab are applied from green tip through petal fall, especially before forecast rain. Follow label rates and rotate fungicide groups to avoid resistance.",
+      "prevention": "Plant scab-resistant varieties, rake and destroy or shred fallen leaves in autumn, prune to open the canopy, and avoid overhead irrigation.",
+      "bn": {
+        "disease": "স্ক্যাব রোগ",
+        "symptoms": "পাতায় জলপাই-সবুজ থেকে বাদামি, মখমলের মতো দাগ পড়ে যা পরে কালো হয়; পাতা কুঁকড়ে হলুদ হয়ে আগেভাগে ঝরে যায়। ফলে কালো, খসখসে, কখনো ফাটা দাগ হয়।",
+        "causes": "ছত্রাকটি ঝরে পড়া আক্রান্ত পাতায় শীত কাটায়। বসন্তে বৃষ্টির পানিতে এর রেণু ছড়িয়ে ঠান্ডা থেকে মৃদু আবহাওয়ায় দীর্ঘ ভেজা সময়ে কচি পাতা ও ফল আক্রমণ করে।",
+        "treatment": "বেশি আক্রান্ত পাতা ও ফল সরিয়ে ফেলুন। কুঁড়ি সবুজ হওয়া থেকে পাপড়ি ঝরা পর্যন্ত, বিশেষ করে বৃষ্টির পূর্বাভাসের আগে, স্ক্যাবের জন্য অনুমোদিত ছত্রাকনাশক লেবেলের মাত্রা মেনে প্রয়োগ করুন এবং প্রতিরোধ ক্ষমতা এড়াতে ছত্রাকনাশকের গ্রুপ বদলে ব্যবহার করুন।",
+        "prevention": "স্ক্যাব-প্রতিরোধী জাত লাগান, শরতে ঝরে পড়া পাতা সংগ্রহ করে নষ্ট করুন, ডালপালা ছেঁটে গাছের ভেতর খোলা রাখুন এবং উপর থেকে সেচ দেওয়া এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Apple",
+      "disease": "Black rot",
+      "aliases": [
+        "Black_rot",
+        "Frogeye leaf spot"
+      ],
+      "pathogen": "Fungus: Botryosphaeria obtusa (Diplodia seriata)",
+      "symptoms": "Small purple leaf spots that enlarge into 'frogeye' lesions with tan or brown centres and purple margins. Fruit get a firm brown-to-black rot, often with rings, and dry into black mummies. Branches may show sunken cankers.",
+      "causes": "The fungus overwinters in mummified fruit, dead wood and cankers. Spores spread by rain and enter through wounds, especially in warm, wet weather and on stressed trees.",
+      "treatment": "Prune out cankers and dead wood well below visible symptoms, remove mummified fruit, and apply fungicides registered for black rot during the growing season according to the label.",
+      "prevention": "Keep trees vigorous, remove fire-blight strikes and dead branches, clear mummies and prunings from the orchard, and avoid wounding bark and fruit.",
+      "bn": {
+        "disease": "কালো পচা রোগ",
+        "symptoms": "পাতায় ছোট বেগুনি দাগ হয় যা বড় হয়ে মাঝখানে তামাটে/বাদামি ও কিনারায় বেগুনি 'ব্যাঙের চোখ' দাগে পরিণত হয়। ফলে শক্ত বাদামি-কালো পচন হয়, ফল শুকিয়ে কালো মমির মতো হয়ে যায়। ডালে বসে যাওয়া ক্যাংকার দেখা দিতে পারে।",
+        "causes": "ছত্রাকটি মমি হওয়া ফল, মরা কাঠ ও ক্যাংকারে বেঁচে থাকে। গরম ও ভেজা আবহাওয়ায় বৃষ্টির পানিতে রেণু ছড়িয়ে ক্ষতস্থান দিয়ে প্রবেশ করে, দুর্বল গাছে বেশি হয়।",
+        "treatment": "ক্যাংকার ও মরা ডাল দৃশ্যমান লক্ষণের বেশ নিচ থেকে ছেঁটে ফেলুন, মমি ফল সরিয়ে ফেলুন এবং মৌসুমে কালো পচা রোগের জন্য অনুমোদিত ছত্রাকনাশক লেবেল অনুযায়ী প্রয়োগ করুন।",
+        "prevention": "গাছ সতেজ রাখুন, মরা ডাল সরিয়ে ফেলুন, বাগান থেকে মমি ফল ও ছাঁটা ডাল পরিষ্কার করুন এবং গাছের ছাল ও ফলে আঘাত এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Apple",
+      "disease": "Cedar apple rust",
+      "aliases": [
+        "Cedar_apple_rust",
+        "Rust"
+      ],
+      "pathogen": "Fungus: Gymnosporangium juniperi-virginianae",
+      "symptoms": "Bright yellow-orange spots on the upper leaf surface in late spring, later with small black dots. Tube-like or cup-shaped structures form on the underside. Severe infection causes early leaf drop and spotted fruit.",
+      "causes": "The fungus needs two hosts: apple and juniper (eastern red cedar). Galls on nearby junipers release spores in wet spring weather that are carried by wind to apple leaves.",
+      "treatment": "Fungicides registered for rust are effective only as protection, applied from pink bud through about petal fall and repeated during wet spring periods. Infected leaves cannot be cured.",
+      "prevention": "Grow rust-resistant apple varieties, remove nearby juniper hosts or their galls where practical, and keep protective sprays timed to spring rains.",
+      "bn": {
+        "disease": "সিডার-আপেল মরিচা রোগ",
+        "symptoms": "বসন্তের শেষে পাতার উপরে উজ্জ্বল হলুদ-কমলা দাগ হয়, পরে তাতে ছোট কালো বিন্দু দেখা যায়। পাতার নিচে নলের মতো বা কাপের মতো গঠন তৈরি হয়। বেশি আক্রমণে পাতা আগেভাগে ঝরে যায় এবং ফলে দাগ পড়ে।",
+        "causes": "এই ছত্রাকের দুটি পোষক লাগে: আপেল ও জুনিপার (সিডার) গাছ। কাছের জুনিপারের গুটি থেকে বসন্তের ভেজা আবহাওয়ায় রেণু বাতাসে উড়ে আপেলের পাতায় আসে।",
+        "treatment": "মরিচা রোগের জন্য অনুমোদিত ছত্রাকনাশক শুধু প্রতিরোধক হিসেবে কাজ করে; গোলাপি কুঁড়ি থেকে পাপড়ি ঝরা পর্যন্ত এবং বসন্তের ভেজা সময়ে পুনরায় প্রয়োগ করুন। আক্রান্ত পাতা আর ভালো হয় না।",
+        "prevention": "মরিচা-প্রতিরোধী আপেল জাত লাগান, সম্ভব হলে কাছের জুনিপার গাছ বা তার গুটি সরিয়ে ফেলুন এবং বসন্তের বৃষ্টির সাথে মিলিয়ে প্রতিরোধক স্প্রে করুন।"
+      }
+    },
+    {
+      "plant": "Cherry",
+      "disease": "Powdery mildew",
+      "aliases": [
+        "Powdery_mildew"
+      ],
+      "pathogen": "Fungus: Podosphaera clandestina",
+      "symptoms": "White, powdery patches on young leaves and shoots. Affected leaves may curl upward, become distorted or brittle, and fruit can show white growth.",
+      "causes": "Spores spread by wind. Unlike many fungi it does not need free water; warm days, high humidity and dense canopies favour it.",
+      "treatment": "Apply fungicides registered for cherry powdery mildew (for example sulphur-based or other approved products) as soon as symptoms appear, following label intervals.",
+      "prevention": "Prune for good air flow and light, avoid excess nitrogen, remove water sprouts and root suckers, and choose less susceptible varieties.",
+      "bn": {
+        "disease": "পাউডারি মিলডিউ (সাদা গুঁড়া রোগ)",
+        "symptoms": "কচি পাতা ও ডগায় সাদা পাউডারের মতো ছোপ দেখা যায়। আক্রান্ত পাতা উপরের দিকে কুঁকড়ে যায়, বিকৃত বা ভঙ্গুর হয়; ফলেও সাদা আস্তরণ পড়তে পারে।",
+        "causes": "রেণু বাতাসে ছড়ায়। অনেক ছত্রাকের মতো এর পানির প্রয়োজন হয় না; গরম দিন, উচ্চ আর্দ্রতা ও ঘন ডালপালা এ রোগ বাড়ায়।",
+        "treatment": "লক্ষণ দেখা মাত্র চেরির পাউডারি মিলডিউর জন্য অনুমোদিত ছত্রাকনাশক (যেমন সালফারভিত্তিক বা অন্য অনুমোদিত পণ্য) লেবেলের নির্দেশিত বিরতিতে প্রয়োগ করুন।",
+        "prevention": "বাতাস ও আলো চলাচলের জন্য ডাল ছাঁটাই করুন, অতিরিক্ত নাইট্রোজেন সার এড়িয়ে চলুন, পানি-ডগা ও গোড়ার চারা সরিয়ে ফেলুন এবং কম সংবেদনশীল জাত বেছে নিন।"
+      }
+    },
+    {
+      "plant": "Corn",
+      "disease": "Gray leaf spot",
+      "aliases": [
+        "Cercospora_leaf_spot Gray_leaf_spot",
+        "Cercospora leaf spot",
+        "Cercospora leaf spot Gray leaf spot"
+      ],
+      "pathogen": "Fungus: Cercospora zeae-maydis",
+      "symptoms": "Long, narrow, rectangular tan to grey lesions that run parallel to and are limited by leaf veins. Lesions may merge and blight whole leaves.",
+      "causes": "The fungus survives on corn residue left on the soil surface. Warm, humid weather with long dew periods, continuous corn and reduced tillage increase risk.",
+      "treatment": "Foliar fungicides registered for gray leaf spot can be justified around tasselling to early silking when lesions are present on lower leaves and weather favours disease.",
+      "prevention": "Plant resistant hybrids, rotate away from corn for at least one season, and manage residue where appropriate.",
+      "bn": {
+        "disease": "ধূসর পাতা দাগ রোগ (সারকোস্পোরা)",
+        "symptoms": "পাতার শিরা বরাবর লম্বা, সরু, আয়তাকার তামাটে থেকে ধূসর দাগ হয়, যা শিরা দিয়ে সীমাবদ্ধ থাকে। দাগগুলো মিলে পুরো পাতা ঝলসে যেতে পারে।",
+        "causes": "ছত্রাকটি মাটির উপরে পড়ে থাকা ভুট্টার অবশিষ্টাংশে বেঁচে থাকে। গরম, আর্দ্র আবহাওয়া, দীর্ঘ শিশির, একই জমিতে বারবার ভুট্টা চাষ ও কম চাষ ঝুঁকি বাড়ায়।",
+        "treatment": "নিচের পাতায় দাগ দেখা দিলে এবং আবহাওয়া অনুকূল থাকলে মোচা বের হওয়া থেকে সিল্ক বের হওয়ার শুরু পর্যন্ত অনুমোদিত ছত্রাকনাশক প্রয়োগ করা যেতে পারে।",
+        "prevention": "প্রতিরোধী হাইব্রিড জাত লাগান, অন্তত এক মৌসুম ভুট্টা ছাড়া অন্য ফসল চাষ করুন এবং উপযুক্ত হলে ফসলের অবশিষ্টাংশ ব্যবস্থাপনা করুন।"
+      }
+    },
+    {
+      "plant": "Corn",
+      "disease": "Common rust",
+      "aliases": [
+        "Common_rust_",
+        "Common_rust",
+        "Rust"
+      ],
+      "pathogen": "Fungus: Puccinia sorghi",
+      "symptoms": "Small, oval to elongated, cinnamon-brown powdery pustules scattered on both upper and lower leaf surfaces. Pustules turn dark brown to black later in the season.",
+      "causes": "Wind-blown spores from other regions. Moderate temperatures and high humidity or heavy dews favour infection.",
+      "treatment": "Usually controlled through resistant hybrids. Fungicides are considered for susceptible hybrids or sweet corn when pustules appear early and weather stays favourable.",
+      "prevention": "Use resistant hybrids, plant early where possible, and scout regularly during cool, humid periods.",
+      "bn": {
+        "disease": "সাধারণ মরিচা রোগ",
+        "symptoms": "পাতার উভয় পাশে ছোট, ডিম্বাকার থেকে লম্বাটে, দারুচিনি-বাদামি গুঁড়াযুক্ত ফুসকুড়ি ছড়িয়ে থাকে। মৌসুমের শেষে ফুসকুড়ি গাঢ় বাদামি থেকে কালো হয়।",
+        "causes": "অন্য এলাকা থেকে বাতাসে আসা রেণু। মাঝারি তাপমাত্রা ও উচ্চ আর্দ্রতা বা ভারী শিশির আক্রমণে সহায়ক।",
+        "treatment": "সাধারণত প্রতিরোধী হাইব্রিড দিয়েই নিয়ন্ত্রণ হয়। সংবেদনশীল জাতে আগেভাগে ফুসকুড়ি দেখা দিলে এবং আবহাওয়া অনুকূল থাকলে ছত্রাকনাশক বিবেচনা করুন।",
+        "prevention": "প্রতিরোধী জাত লাগান, সম্ভব হলে আগাম বপন করুন এবং ঠান্ডা ও আর্দ্র সময়ে নিয়মিত জমি পর্যবেক্ষণ করুন।"
+      }
+    },
+    {
+      "plant": "Corn",
+      "disease": "Northern leaf blight",
+      "aliases": [
+        "Northern_Leaf_Blight"
+      ],
+      "pathogen": "Fungus: Exserohilum turcicum (Setosphaeria turcica)",
+      "symptoms": "Long, elliptical, cigar-shaped grey-green to tan lesions, roughly 2.5 to 15 cm long, usually starting on lower leaves. Dark spore masses may form in humid weather.",
+      "causes": "The fungus survives on infected corn residue. Moderate temperatures with long periods of leaf wetness favour spread by wind and rain splash.",
+      "treatment": "Fungicides registered for northern leaf blight can protect upper leaves when disease appears before or around tasselling on susceptible hybrids.",
+      "prevention": "Grow resistant hybrids, rotate crops, and reduce infected residue through tillage where suitable.",
+      "bn": {
+        "disease": "উত্তরাঞ্চলীয় পাতা ঝলসানো রোগ (নর্দার্ন লিফ ব্লাইট)",
+        "symptoms": "লম্বা, উপবৃত্তাকার, চুরুটের মতো ধূসর-সবুজ থেকে তামাটে দাগ (প্রায় ২.৫ থেকে ১৫ সেমি) সাধারণত নিচের পাতা থেকে শুরু হয়। আর্দ্র আবহাওয়ায় দাগে কালচে রেণু জমতে পারে।",
+        "causes": "ছত্রাকটি আক্রান্ত ভুট্টার অবশিষ্টাংশে বেঁচে থাকে। মাঝারি তাপমাত্রা ও দীর্ঘ সময় পাতা ভেজা থাকলে বাতাস ও বৃষ্টির ছিটায় ছড়ায়।",
+        "treatment": "সংবেদনশীল জাতে মোচা বের হওয়ার আগে বা আশেপাশে রোগ দেখা দিলে অনুমোদিত ছত্রাকনাশক দিয়ে উপরের পাতা রক্ষা করা যায়।",
+        "prevention": "প্রতিরোধী হাইব্রিড চাষ করুন, শস্য পর্যায় অনুসরণ করুন এবং উপযুক্ত হলে চাষের মাধ্যমে আক্রান্ত অবশিষ্টাংশ কমান।"
+      }
+    },
+    {
+      "plant": "Grape",
+      "disease": "Black rot",
+      "aliases": [
+        "Black_rot"
+      ],
+      "pathogen": "Fungus: Guignardia bidwellii (Phyllosticta ampelicida)",
+      "symptoms": "Circular, tan to reddish-brown leaf spots with dark borders and tiny black dots (fruiting bodies). Berries turn brown, then shrivel into hard black mummies.",
+      "causes": "The fungus overwinters in mummified berries and infected canes. Rain spreads spores during warm, wet weather from bloom until berries begin to colour.",
+      "treatment": "Remove infected clusters and mummies. Apply fungicides registered for black rot from early shoot growth through about four weeks after bloom, especially before rain.",
+      "prevention": "Remove all mummies from vines and the ground during dormant pruning, improve canopy air flow, and control weeds under vines.",
+      "bn": {
+        "disease": "কালো পচা রোগ",
+        "symptoms": "পাতায় গোলাকার, তামাটে থেকে লালচে-বাদামি দাগ হয়, কিনারা গাঢ় এবং ভেতরে ছোট কালো বিন্দু থাকে। আঙুরের দানা বাদামি হয়ে কুঁচকে শক্ত কালো মমিতে পরিণত হয়।",
+        "causes": "ছত্রাকটি মমি হওয়া দানা ও আক্রান্ত লতায় শীত কাটায়। ফুল আসা থেকে দানায় রং ধরা পর্যন্ত গরম ও ভেজা আবহাওয়ায় বৃষ্টিতে রেণু ছড়ায়।",
+        "treatment": "আক্রান্ত থোকা ও মমি সরিয়ে ফেলুন। কচি ডগা বের হওয়া থেকে ফুল ফোটার প্রায় চার সপ্তাহ পর পর্যন্ত, বিশেষ করে বৃষ্টির আগে, অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "সুপ্ত মৌসুমে ছাঁটাইয়ের সময় লতা ও মাটি থেকে সব মমি সরিয়ে ফেলুন, লতার ভেতর বাতাস চলাচল বাড়ান এবং লতার নিচের আগাছা পরিষ্কার রাখুন।"
+      }
+    },
+    {
+      "plant": "Grape",
+      "disease": "Esca (Black measles)",
+      "aliases": [
+        "Esca_(Black_Measles)",
+        "Esca",
+        "Black measles"
+      ],
+      "pathogen": "Fungal trunk disease complex: Phaeomoniella chlamydospora, Phaeoacremonium spp. and others",
+      "symptoms": "'Tiger-stripe' leaves with yellow or red bands between the veins that turn brown and dry. Berries may show small dark spots ('measles'). Vines may suddenly collapse in hot weather.",
+      "causes": "Wood-infecting fungi enter mainly through large pruning wounds and grow inside the trunk and arms over several years.",
+      "treatment": "There is no cure. Remove and destroy dead or symptomatic wood, and consider trunk renewal by retraining a healthy shoot from below the infected wood.",
+      "prevention": "Prune in dry weather and, where possible, late in the dormant season. Protect large pruning cuts with registered wound sealants or treatments, and use clean nursery stock.",
+      "bn": {
+        "disease": "এসকা রোগ (ব্ল্যাক মিজলস)",
+        "symptoms": "পাতার শিরার মাঝে হলুদ বা লাল 'বাঘের ডোরা'র মতো দাগ হয় যা পরে বাদামি হয়ে শুকিয়ে যায়। দানায় ছোট কালো দাগ ('মিজলস') হতে পারে। গরমে লতা হঠাৎ নেতিয়ে মরে যেতে পারে।",
+        "causes": "কাঠ আক্রমণকারী কয়েকটি ছত্রাক মূলত বড় ছাঁটাই-ক্ষত দিয়ে ঢুকে কয়েক বছর ধরে কাণ্ড ও শাখার ভেতরে বাড়ে।",
+        "treatment": "এর কোনো প্রতিকার নেই। মরা বা লক্ষণযুক্ত কাঠ কেটে নষ্ট করুন এবং আক্রান্ত অংশের নিচ থেকে একটি সুস্থ ডগা দিয়ে নতুন কাণ্ড তৈরির কথা বিবেচনা করুন।",
+        "prevention": "শুকনো আবহাওয়ায় এবং সম্ভব হলে সুপ্ত মৌসুমের শেষে ছাঁটাই করুন। বড় কাটা অংশে অনুমোদিত ক্ষত-রক্ষাকারী প্রলেপ দিন এবং রোগমুক্ত চারা ব্যবহার করুন।"
+      }
+    },
+    {
+      "plant": "Grape",
+      "disease": "Leaf blight (Isariopsis leaf spot)",
+      "aliases": [
+        "Leaf_blight_(Isariopsis_Leaf_Spot)",
+        "Isariopsis leaf spot",
+        "Leaf blight"
+      ],
+      "pathogen": "Fungus: Pseudocercospora vitis (Isariopsis clavispora)",
+      "symptoms": "Irregular dark red-brown to black spots on older leaves, often with a yellow edge. Spots can join, leaves dry and drop early, mostly later in the season.",
+      "causes": "The fungus survives on fallen infected leaves and spreads in warm, humid or rainy conditions.",
+      "treatment": "Fungicide programmes used for other grape leaf diseases usually control it. Remove heavily infected leaves.",
+      "prevention": "Collect and destroy fallen leaves, keep the canopy open, and avoid wetting foliage during irrigation.",
+      "bn": {
+        "disease": "পাতা ঝলসানো রোগ (আইসারিওপসিস পাতা দাগ)",
+        "symptoms": "পুরনো পাতায় অনিয়মিত গাঢ় লালচে-বাদামি থেকে কালো দাগ হয়, প্রায়ই কিনারা হলুদ থাকে। দাগ মিলে পাতা শুকিয়ে আগেভাগে ঝরে যায়, সাধারণত মৌসুমের শেষ দিকে।",
+        "causes": "ছত্রাকটি ঝরে পড়া আক্রান্ত পাতায় বেঁচে থাকে এবং গরম, আর্দ্র বা বৃষ্টির আবহাওয়ায় ছড়ায়।",
+        "treatment": "আঙুরের অন্যান্য পাতার রোগের জন্য ব্যবহৃত ছত্রাকনাশক কর্মসূচিতেই সাধারণত এটি নিয়ন্ত্রণ হয়। বেশি আক্রান্ত পাতা সরিয়ে ফেলুন।",
+        "prevention": "ঝরা পাতা সংগ্রহ করে নষ্ট করুন, লতার ভেতর খোলা রাখুন এবং সেচের সময় পাতা ভেজানো এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Citrus",
+      "disease": "Huanglongbing (Citrus greening)",
+      "aliases": [
+        "Haunglongbing_(Citrus_greening)",
+        "Haunglongbing (Citrus greening)",
+        "Huanglongbing",
+        "HLB",
+        "Citrus greening",
+        "Greening"
+      ],
+      "pathogen": "Bacterium: Candidatus Liberibacter spp. (mainly C. L. asiaticus), spread by the Asian citrus psyllid (Diaphorina citri)",
+      "symptoms": "Blotchy, uneven yellow mottling of leaves that is not symmetrical across the midrib, yellow shoots, small upright leaves, twig dieback. Fruit are small, lopsided, stay green at the bottom and taste bitter.",
+      "causes": "The bacterium lives in the tree's phloem and is spread by feeding psyllid insects and by grafting infected budwood.",
+      "treatment": "There is no cure. Confirm with a laboratory test, then remove infected trees to protect the rest of the orchard, and report it where required by law.",
+      "prevention": "Plant certified disease-free nursery trees, control psyllids in coordination with neighbours, inspect new flush regularly, and follow local quarantine rules.",
+      "bn": {
+        "disease": "সাইট্রাস গ্রিনিং (হুয়াংলংবিং)",
+        "symptoms": "পাতায় অসম, ছোপ ছোপ হলুদ দাগ হয় যা মধ্যশিরার দুই পাশে একরকম নয়; ডগা হলুদ হয়, পাতা ছোট ও খাড়া হয়, ডাল আগা থেকে মরে। ফল ছোট, একপাশে বাঁকা, নিচের দিক সবুজ থাকে এবং স্বাদ তেতো হয়।",
+        "causes": "ব্যাকটেরিয়াটি গাছের খাদ্য পরিবহন নালিতে (ফ্লোয়েম) থাকে এবং এশীয় সাইট্রাস সাইলিড পোকা খাওয়ার সময় ও আক্রান্ত কলম-চারার মাধ্যমে ছড়ায়।",
+        "treatment": "এর কোনো প্রতিকার নেই। গবেষণাগারে পরীক্ষা করে নিশ্চিত হন, তারপর বাকি বাগান রক্ষায় আক্রান্ত গাছ তুলে ফেলুন এবং আইন অনুযায়ী প্রয়োজন হলে কর্তৃপক্ষকে জানান।",
+        "prevention": "প্রত্যয়িত রোগমুক্ত চারা লাগান, প্রতিবেশীদের সাথে মিলে সাইলিড পোকা দমন করুন, নতুন কুশি নিয়মিত পরীক্ষা করুন এবং স্থানীয় সংগনিরোধ (কোয়ারেন্টাইন) নিয়ম মেনে চলুন।"
+      }
+    },
+    {
+      "plant": "Peach",
+      "disease": "Bacterial spot",
+      "aliases": [
+        "Bacterial_spot"
+      ],
+      "pathogen": "Bacterium: Xanthomonas arboricola pv. pruni",
+      "symptoms": "Small, water-soaked, angular spots that turn purple-black; centres fall out leaving a 'shot-hole' look. Leaves yellow and drop. Fruit get pitted, cracked spots.",
+      "causes": "Bacteria overwinter in twig cankers and spread by wind-driven rain, especially on sandy soils and in warm, wet, windy weather.",
+      "treatment": "Copper-based bactericides (and other products registered locally) applied from dormant season through early growth reduce spread. Copper can damage leaves, so follow label rates carefully.",
+      "prevention": "Plant resistant varieties, maintain good tree vigour, use windbreaks, and avoid excessive nitrogen.",
+      "bn": {
+        "disease": "ব্যাকটেরিয়াজনিত দাগ রোগ",
+        "symptoms": "ছোট, পানিভেজা, কৌণিক দাগ হয় যা বেগুনি-কালো হয়ে যায়; দাগের মাঝখান ঝরে গিয়ে পাতা ছিদ্রযুক্ত ('শট-হোল') দেখায়। পাতা হলুদ হয়ে ঝরে, ফলে গর্তযুক্ত ফাটা দাগ হয়।",
+        "causes": "ব্যাকটেরিয়া ডালের ক্যাংকারে শীত কাটায় এবং বাতাসসহ বৃষ্টিতে ছড়ায়, বিশেষ করে বেলে মাটিতে ও গরম, ভেজা, ঝোড়ো আবহাওয়ায়।",
+        "treatment": "সুপ্ত মৌসুম থেকে নতুন বৃদ্ধির শুরু পর্যন্ত কপারভিত্তিক বা স্থানীয়ভাবে অনুমোদিত ব্যাকটেরিয়ানাশক প্রয়োগে বিস্তার কমে। কপার পাতার ক্ষতি করতে পারে, তাই লেবেলের মাত্রা সাবধানে মানুন।",
+        "prevention": "প্রতিরোধী জাত লাগান, গাছ সতেজ রাখুন, বায়ুরোধী বেড়া (উইন্ডব্রেক) দিন এবং অতিরিক্ত নাইট্রোজেন এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Pepper",
+      "disease": "Bacterial spot",
+      "aliases": [
+        "Bacterial_spot"
+      ],
+      "pathogen": "Bacterium: Xanthomonas euvesicatoria and related Xanthomonas species",
+      "symptoms": "Small, water-soaked spots on leaves that become brown and greasy-looking, sometimes with a yellow halo. Leaves yellow and drop. Fruit develop raised, scabby spots.",
+      "causes": "Carried on seed and transplants and in crop residue. Spread by rain splash, overhead irrigation, handling wet plants, and warm humid weather.",
+      "treatment": "Remove infected plants early. Copper-based bactericides, often combined with a protectant fungicide such as mancozeb where permitted, can slow spread but do not cure infected leaves.",
+      "prevention": "Use certified disease-free seed and transplants, rotate away from pepper and tomato for 2 to 3 years, avoid overhead watering, and do not work in wet plants.",
+      "bn": {
+        "disease": "ব্যাকটেরিয়াজনিত দাগ রোগ",
+        "symptoms": "পাতায় ছোট, পানিভেজা দাগ হয় যা বাদামি ও তৈলাক্ত দেখায়, কখনো চারপাশে হলুদ বলয় থাকে। পাতা হলুদ হয়ে ঝরে; ফলে উঁচু, খসখসে দাগ হয়।",
+        "causes": "বীজ, চারা ও ফসলের অবশিষ্টাংশে থাকে। বৃষ্টির ছিটা, উপর থেকে সেচ, ভেজা গাছ নাড়াচাড়া এবং গরম আর্দ্র আবহাওয়ায় ছড়ায়।",
+        "treatment": "আক্রান্ত গাছ দ্রুত তুলে ফেলুন। কপারভিত্তিক ব্যাকটেরিয়ানাশক (অনুমোদিত হলে ম্যানকোজেবের সাথে) বিস্তার কমায়, তবে আক্রান্ত পাতা সারায় না।",
+        "prevention": "প্রত্যয়িত রোগমুক্ত বীজ ও চারা ব্যবহার করুন, ২ থেকে ৩ বছর মরিচ-টমেটো ছাড়া অন্য ফসল চাষ করুন, উপর থেকে সেচ এড়িয়ে চলুন এবং ভেজা গাছে কাজ করবেন না।"
+      }
+    },
+    {
+      "plant": "Potato",
+      "disease": "Early blight",
+      "aliases": [
+        "Early_blight"
+      ],
+      "pathogen": "Fungus: Alternaria solani",
+      "symptoms": "Dark brown spots with concentric rings ('target' or bull's-eye pattern), often with a yellow halo, starting on older lower leaves. Leaves may yellow and die.",
+      "causes": "The fungus survives in plant debris and soil. Warm weather with alternating wet and dry periods and stressed or ageing plants favour it.",
+      "treatment": "Remove infected lower leaves. Apply fungicides registered for early blight (protectants such as chlorothalonil or mancozeb where permitted) at label intervals once disease appears.",
+      "prevention": "Rotate crops for at least 2 to 3 years, use certified seed, maintain adequate nitrogen, irrigate at the base, and destroy crop debris after harvest.",
+      "bn": {
+        "disease": "আগাম ধসা রোগ (আর্লি ব্লাইট)",
+        "symptoms": "নিচের পুরনো পাতায় প্রথমে গাঢ় বাদামি দাগ হয়, যাতে বৃত্তাকার বলয় (নিশানার মতো) ও চারপাশে হলুদ আভা থাকে। পাতা হলুদ হয়ে মরে যেতে পারে।",
+        "causes": "ছত্রাকটি ফসলের অবশিষ্টাংশ ও মাটিতে বেঁচে থাকে। গরম আবহাওয়ায় পালা করে ভেজা ও শুকনো অবস্থা এবং দুর্বল বা বয়স্ক গাছ এ রোগ বাড়ায়।",
+        "treatment": "আক্রান্ত নিচের পাতা সরিয়ে ফেলুন। রোগ দেখা দিলে আগাম ধসার জন্য অনুমোদিত ছত্রাকনাশক (যেমন অনুমোদিত হলে ক্লোরোথ্যালোনিল বা ম্যানকোজেব) লেবেলের বিরতিতে প্রয়োগ করুন।",
+        "prevention": "অন্তত ২ থেকে ৩ বছর শস্য পর্যায় মানুন, প্রত্যয়িত বীজআলু ব্যবহার করুন, পর্যাপ্ত নাইট্রোজেন দিন, গোড়ায় সেচ দিন এবং ফসল তোলার পর অবশিষ্টাংশ নষ্ট করুন।"
+      }
+    },
+    {
+      "plant": "Potato",
+      "disease": "Late blight",
+      "aliases": [
+        "Late_blight"
+      ],
+      "pathogen": "Oomycete (water mould): Phytophthora infestans",
+      "symptoms": "Large, pale green to dark brown, water-soaked patches, often at leaf tips and edges. In humid conditions a white fuzzy growth appears on the underside. Spreads very fast; tubers develop reddish-brown rot.",
+      "causes": "Spores spread by wind and rain from infected plants, volunteer potatoes and cull piles. Cool, wet, humid weather is ideal and can destroy a field within days.",
+      "treatment": "Act immediately: remove and destroy infected plants, and apply fungicides registered for late blight on a protective schedule. Destroy vines before harvest to protect tubers.",
+      "prevention": "Plant certified seed tubers and resistant varieties, destroy cull piles and volunteers, hill soil over tubers, and use disease-forecast alerts to time protective sprays.",
+      "bn": {
+        "disease": "নাবি ধসা রোগ (লেট ব্লাইট)",
+        "symptoms": "পাতার আগা ও কিনারা থেকে বড়, ফ্যাকাশে সবুজ থেকে গাঢ় বাদামি, পানিভেজা ছোপ হয়। আর্দ্র আবহাওয়ায় পাতার নিচে সাদা তুলার মতো আস্তরণ পড়ে। খুব দ্রুত ছড়ায়; আলুতে লালচে-বাদামি পচন হয়।",
+        "causes": "আক্রান্ত গাছ, আগের ফসলের অঙ্কুরিত আলু ও ফেলে দেওয়া আলুর স্তূপ থেকে বাতাস ও বৃষ্টিতে রেণু ছড়ায়। ঠান্ডা, কুয়াশাচ্ছন্ন, ভেজা ও আর্দ্র আবহাওয়ায় কয়েক দিনেই পুরো জমি নষ্ট হতে পারে।",
+        "treatment": "সঙ্গে সঙ্গে ব্যবস্থা নিন: আক্রান্ত গাছ তুলে নষ্ট করুন এবং নাবি ধসার জন্য অনুমোদিত ছত্রাকনাশক নিয়মিত প্রতিরোধক সূচিতে প্রয়োগ করুন। আলু তোলার আগে গাছের উপরের অংশ কেটে নষ্ট করুন।",
+        "prevention": "প্রত্যয়িত বীজআলু ও প্রতিরোধী জাত লাগান, ফেলে দেওয়া আলুর স্তূপ ও স্বতঃস্ফূর্ত গাছ নষ্ট করুন, আলুর উপর মাটি তুলে দিন এবং কুয়াশা/রোগের পূর্বাভাস দেখে প্রতিরোধক স্প্রে করুন।"
+      }
+    },
+    {
+      "plant": "Squash",
+      "disease": "Powdery mildew",
+      "aliases": [
+        "Powdery_mildew"
+      ],
+      "pathogen": "Fungi: Podosphaera xanthii and Golovinomyces cichoracearum",
+      "symptoms": "White powdery spots on upper and lower leaf surfaces and stems that spread to cover whole leaves. Leaves yellow, dry and die early; fruit may be small or sunburned.",
+      "causes": "Wind-blown spores. Warm days, high humidity, shade and crowded plants favour it; it does not need free water on leaves.",
+      "treatment": "Remove heavily infected leaves. Apply fungicides registered for cucurbit powdery mildew (for example sulphur, potassium bicarbonate or other approved products) at first signs, rotating fungicide groups.",
+      "prevention": "Plant resistant varieties, give plants full sun and spacing for air flow, and avoid excess nitrogen.",
+      "bn": {
+        "disease": "পাউডারি মিলডিউ (সাদা গুঁড়া রোগ)",
+        "symptoms": "পাতার উপরে-নিচে ও কাণ্ডে সাদা পাউডারের মতো দাগ হয় যা ছড়িয়ে পুরো পাতা ঢেকে ফেলে। পাতা হলুদ হয়ে শুকিয়ে আগেভাগে মরে; ফল ছোট হতে পারে বা রোদে পুড়ে যেতে পারে।",
+        "causes": "বাতাসে ভাসমান রেণু। গরম দিন, উচ্চ আর্দ্রতা, ছায়া ও ঘন গাছ এতে সহায়ক; পাতায় পানির প্রয়োজন হয় না।",
+        "treatment": "বেশি আক্রান্ত পাতা সরিয়ে ফেলুন। প্রথম লক্ষণে কুমড়াজাতীয় ফসলের পাউডারি মিলডিউর জন্য অনুমোদিত ছত্রাকনাশক (যেমন সালফার বা অন্য অনুমোদিত পণ্য) গ্রুপ বদলে প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত লাগান, গাছে পূর্ণ রোদ ও বাতাস চলাচলের মতো দূরত্ব দিন এবং অতিরিক্ত নাইট্রোজেন এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Strawberry",
+      "disease": "Leaf scorch",
+      "aliases": [
+        "Leaf_scorch"
+      ],
+      "pathogen": "Fungus: Diplocarpon earlianum",
+      "symptoms": "Many small, irregular dark purple spots on the upper leaf surface. Spots join and the leaf turns purple-red to brown and looks burned or 'scorched', unlike leaf spot which has pale centres.",
+      "causes": "The fungus survives on infected old leaves. Spores spread by rain splash and irrigation in warm, wet weather.",
+      "treatment": "Remove and destroy infected leaves after harvest (renovation). Fungicides registered for strawberry leaf diseases can protect new growth.",
+      "prevention": "Use certified disease-free plants and resistant varieties, use drip instead of overhead irrigation, space plants well, and renew beds regularly.",
+      "bn": {
+        "disease": "পাতা ঝলসানো রোগ (লিফ স্কর্চ)",
+        "symptoms": "পাতার উপরে অনেক ছোট, অনিয়মিত গাঢ় বেগুনি দাগ হয়। দাগ মিলে পাতা বেগুনি-লাল থেকে বাদামি হয়ে পোড়া বা ঝলসানো দেখায়।",
+        "causes": "ছত্রাকটি পুরনো আক্রান্ত পাতায় বেঁচে থাকে। গরম ও ভেজা আবহাওয়ায় বৃষ্টি ও সেচের পানির ছিটায় রেণু ছড়ায়।",
+        "treatment": "ফল তোলার পর আক্রান্ত পাতা সরিয়ে নষ্ট করুন। স্ট্রবেরির পাতার রোগের জন্য অনুমোদিত ছত্রাকনাশক নতুন পাতা রক্ষা করতে পারে।",
+        "prevention": "প্রত্যয়িত রোগমুক্ত চারা ও প্রতিরোধী জাত ব্যবহার করুন, উপর থেকে সেচের বদলে ড্রিপ সেচ দিন, গাছের মধ্যে যথেষ্ট দূরত্ব রাখুন এবং নিয়মিত বেড নবায়ন করুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Bacterial spot",
+      "aliases": [
+        "Bacterial_spot"
+      ],
+      "pathogen": "Bacteria: Xanthomonas vesicatoria, X. euvesicatoria, X. perforans, X. gardneri",
+      "symptoms": "Small, dark, water-soaked spots on leaves, sometimes with a yellow halo, that become brown and greasy. Leaves yellow and drop. Fruit develop small raised, scabby spots.",
+      "causes": "Spread through infected seed and transplants, crop debris, rain splash, overhead irrigation and handling wet plants. Warm, wet weather favours it.",
+      "treatment": "Remove infected plants early. Copper-based bactericides, often combined with mancozeb where permitted, slow spread but do not cure infected tissue.",
+      "prevention": "Use disease-free seed and transplants, rotate away from tomato and pepper for 2 to 3 years, use drip irrigation, and sanitise tools and stakes.",
+      "bn": {
+        "disease": "ব্যাকটেরিয়াজনিত দাগ রোগ",
+        "symptoms": "পাতায় ছোট, গাঢ়, পানিভেজা দাগ হয়, কখনো হলুদ বলয়সহ, যা বাদামি ও তৈলাক্ত হয়। পাতা হলুদ হয়ে ঝরে; ফলে ছোট উঁচু খসখসে দাগ হয়।",
+        "causes": "আক্রান্ত বীজ ও চারা, ফসলের অবশিষ্টাংশ, বৃষ্টির ছিটা, উপর থেকে সেচ এবং ভেজা গাছ নাড়াচাড়ায় ছড়ায়। গরম ও ভেজা আবহাওয়া সহায়ক।",
+        "treatment": "আক্রান্ত গাছ দ্রুত তুলে ফেলুন। কপারভিত্তিক ব্যাকটেরিয়ানাশক (অনুমোদিত হলে ম্যানকোজেবের সাথে) বিস্তার কমায়, কিন্তু আক্রান্ত অংশ সারায় না।",
+        "prevention": "রোগমুক্ত বীজ ও চারা ব্যবহার করুন, ২ থেকে ৩ বছর টমেটো-মরিচ ছাড়া অন্য ফসল চাষ করুন, ড্রিপ সেচ দিন এবং যন্ত্রপাতি ও খুঁটি জীবাণুমুক্ত করুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Early blight",
+      "aliases": [
+        "Early_blight"
+      ],
+      "pathogen": "Fungus: Alternaria linariae (A. solani)",
+      "symptoms": "Brown spots with concentric rings (target pattern) and a yellow halo on older lower leaves first. Stems get dark lesions and fruit may rot near the stem end.",
+      "causes": "The fungus survives on infected debris and in soil. Warm, humid weather, heavy dew and stressed plants favour it.",
+      "treatment": "Remove infected lower leaves. Apply fungicides registered for early blight at label intervals after first symptoms.",
+      "prevention": "Rotate crops, mulch to stop soil splash, stake and prune for air flow, water at the base, and remove plant debris at season end.",
+      "bn": {
+        "disease": "আগাম ধসা রোগ (আর্লি ব্লাইট)",
+        "symptoms": "নিচের পুরনো পাতায় প্রথমে বৃত্তাকার বলয়যুক্ত (নিশানার মতো) বাদামি দাগ ও হলুদ আভা দেখা যায়। কাণ্ডে কালো দাগ হয় এবং ফলের বোঁটার দিকে পচন ধরতে পারে।",
+        "causes": "ছত্রাকটি আক্রান্ত অবশিষ্টাংশ ও মাটিতে বেঁচে থাকে। গরম, আর্দ্র আবহাওয়া, ভারী শিশির ও দুর্বল গাছ এতে সহায়ক।",
+        "treatment": "আক্রান্ত নিচের পাতা সরিয়ে ফেলুন। প্রথম লক্ষণের পর আগাম ধসার জন্য অনুমোদিত ছত্রাকনাশক লেবেলের বিরতিতে প্রয়োগ করুন।",
+        "prevention": "শস্য পর্যায় মানুন, মাটির ছিটা ঠেকাতে মালচ দিন, খুঁটি দিয়ে ও ডাল ছেঁটে বাতাস চলাচল বাড়ান, গোড়ায় সেচ দিন এবং মৌসুম শেষে অবশিষ্টাংশ সরিয়ে ফেলুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Late blight",
+      "aliases": [
+        "Late_blight"
+      ],
+      "pathogen": "Oomycete (water mould): Phytophthora infestans",
+      "symptoms": "Large greasy, grey-green to brown patches on leaves, often with white fuzzy growth underneath in humid weather. Brown lesions on stems. Fruit get firm, greasy brown patches.",
+      "causes": "Airborne spores from infected tomato or potato plants. Cool, wet, humid weather allows very rapid spread.",
+      "treatment": "Remove and destroy infected plants immediately (do not compost). Protect healthy plants with fungicides registered for late blight on a regular schedule.",
+      "prevention": "Use resistant varieties, avoid planting near potatoes, keep foliage dry, space plants well, and watch local late blight alerts.",
+      "bn": {
+        "disease": "নাবি ধসা রোগ (লেট ব্লাইট)",
+        "symptoms": "পাতায় বড় তৈলাক্ত, ধূসর-সবুজ থেকে বাদামি ছোপ হয়, আর্দ্র আবহাওয়ায় নিচে সাদা তুলার মতো আস্তরণ পড়ে। কাণ্ডে বাদামি দাগ হয়; ফলে শক্ত তৈলাক্ত বাদামি ছোপ পড়ে।",
+        "causes": "আক্রান্ত টমেটো বা আলু গাছ থেকে বাতাসে রেণু আসে। ঠান্ডা, ভেজা, কুয়াশাচ্ছন্ন ও আর্দ্র আবহাওয়ায় খুব দ্রুত ছড়ায়।",
+        "treatment": "আক্রান্ত গাছ সঙ্গে সঙ্গে তুলে নষ্ট করুন (কম্পোস্ট করবেন না)। সুস্থ গাছ রক্ষায় নাবি ধসার জন্য অনুমোদিত ছত্রাকনাশক নিয়মিত সূচিতে প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত লাগান, আলুর জমির কাছে টমেটো চাষ এড়িয়ে চলুন, পাতা শুকনো রাখুন, যথেষ্ট দূরত্বে চারা লাগান এবং স্থানীয় নাবি ধসার সতর্কবার্তা খেয়াল রাখুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Leaf mold",
+      "aliases": [
+        "Leaf_Mold",
+        "Leaf mould"
+      ],
+      "pathogen": "Fungus: Passalora fulva (Fulvia fulva)",
+      "symptoms": "Pale green to yellow spots on the upper leaf surface, with olive-green to brown velvety mould directly underneath. Leaves wither and drop.",
+      "causes": "Mainly a problem in greenhouses and tunnels. Relative humidity above about 85% and poor ventilation allow spores to infect.",
+      "treatment": "Remove infected leaves, improve ventilation, and apply fungicides registered for leaf mould if needed.",
+      "prevention": "Keep humidity below 85% with ventilation and heating, avoid wetting leaves, space and prune plants, and grow resistant varieties.",
+      "bn": {
+        "disease": "পাতার ছাঁচ রোগ (লিফ মোল্ড)",
+        "symptoms": "পাতার উপরে ফ্যাকাশে সবুজ থেকে হলুদ দাগ হয় এবং ঠিক নিচে জলপাই-সবুজ থেকে বাদামি মখমলের মতো ছত্রাকের আস্তরণ পড়ে। পাতা শুকিয়ে ঝরে যায়।",
+        "causes": "মূলত গ্রিনহাউস ও পলিটানেলের সমস্যা। আপেক্ষিক আর্দ্রতা প্রায় ৮৫% এর বেশি এবং বাতাস চলাচল কম থাকলে রেণু আক্রমণ করে।",
+        "treatment": "আক্রান্ত পাতা সরিয়ে ফেলুন, বাতাস চলাচল বাড়ান এবং প্রয়োজনে লিফ মোল্ডের জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "বায়ু চলাচল দিয়ে আর্দ্রতা ৮৫% এর নিচে রাখুন, পাতা ভেজানো এড়িয়ে চলুন, গাছ ফাঁকা করে লাগান ও ছাঁটাই করুন এবং প্রতিরোধী জাত চাষ করুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Septoria leaf spot",
+      "aliases": [
+        "Septoria_leaf_spot"
+      ],
+      "pathogen": "Fungus: Septoria lycopersici",
+      "symptoms": "Many small, round spots with dark brown borders and grey or tan centres, often with tiny black dots in the centre. Starts on lower leaves, which yellow and fall.",
+      "causes": "The fungus survives on plant debris and solanaceous weeds. Rain splash and overhead watering spread spores in warm, wet weather.",
+      "treatment": "Remove infected lower leaves and apply fungicides registered for Septoria leaf spot at label intervals.",
+      "prevention": "Rotate crops, remove debris and nightshade weeds, mulch, stake plants, and water at the base.",
+      "bn": {
+        "disease": "সেপটোরিয়া পাতা দাগ রোগ",
+        "symptoms": "অনেক ছোট, গোল দাগ হয় যার কিনারা গাঢ় বাদামি ও মাঝখান ধূসর বা তামাটে, প্রায়ই মাঝে ক্ষুদ্র কালো বিন্দু থাকে। নিচের পাতা থেকে শুরু হয়, পাতা হলুদ হয়ে ঝরে যায়।",
+        "causes": "ছত্রাকটি ফসলের অবশিষ্টাংশ ও বেগুনজাতীয় আগাছায় বেঁচে থাকে। গরম ও ভেজা আবহাওয়ায় বৃষ্টির ছিটা ও উপর থেকে সেচে রেণু ছড়ায়।",
+        "treatment": "আক্রান্ত নিচের পাতা সরিয়ে ফেলুন এবং সেপটোরিয়া পাতা দাগের জন্য অনুমোদিত ছত্রাকনাশক লেবেলের বিরতিতে প্রয়োগ করুন।",
+        "prevention": "শস্য পর্যায় মানুন, অবশিষ্টাংশ ও বেগুনজাতীয় আগাছা সরিয়ে ফেলুন, মালচ দিন, খুঁটি দিন এবং গোড়ায় সেচ দিন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Spider mites (Two-spotted spider mite)",
+      "aliases": [
+        "Spider_mites Two-spotted_spider_mite",
+        "Spider mites Two-spotted spider mite",
+        "Spider mites",
+        "Two-spotted spider mite"
+      ],
+      "pathogen": "Pest (mite): Tetranychus urticae",
+      "symptoms": "Fine yellow or white speckling (stippling) on leaves, which turn bronze, dry and drop. Fine webbing on the underside of leaves and between stems in heavy infestations.",
+      "causes": "Tiny mites feed on leaf cells. Hot, dry, dusty conditions and the use of broad-spectrum insecticides that kill natural predators lead to outbreaks.",
+      "treatment": "Spray the leaf undersides with water, use insecticidal soap or horticultural oil, release predatory mites (such as Phytoseiulus persimilis), or use a registered miticide, rotating modes of action.",
+      "prevention": "Avoid drought stress and dusty conditions, control weeds, inspect leaf undersides regularly, and protect natural enemies by avoiding unnecessary broad-spectrum sprays.",
+      "bn": {
+        "disease": "লাল মাকড় (দুই-দাগযুক্ত মাকড়)",
+        "symptoms": "পাতায় সূক্ষ্ম হলুদ বা সাদা ছিটছিটে দাগ হয়, পাতা তামাটে হয়ে শুকিয়ে ঝরে যায়। বেশি আক্রমণে পাতার নিচে ও ডালের মাঝে সূক্ষ্ম জাল দেখা যায়।",
+        "causes": "অতি ক্ষুদ্র মাকড় পাতার কোষ থেকে রস খায়। গরম, শুকনো, ধুলোময় অবস্থা এবং প্রাকৃতিক শত্রু মেরে ফেলা সর্বব্যাপী কীটনাশকের ব্যবহারে আক্রমণ বাড়ে।",
+        "treatment": "পাতার নিচে পানি স্প্রে করুন, কীটনাশক সাবান বা উদ্যান তেল ব্যবহার করুন, শিকারি মাকড় ছাড়ুন, অথবা অনুমোদিত মাকড়নাশক কার্যপদ্ধতি বদলে প্রয়োগ করুন।",
+        "prevention": "খরার চাপ ও ধুলো এড়িয়ে চলুন, আগাছা দমন করুন, নিয়মিত পাতার নিচের দিক পরীক্ষা করুন এবং অপ্রয়োজনীয় কীটনাশক এড়িয়ে উপকারী পোকা রক্ষা করুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Target spot",
+      "aliases": [
+        "Target_Spot"
+      ],
+      "pathogen": "Fungus: Corynespora cassiicola",
+      "symptoms": "Brown spots with light centres and concentric rings, sometimes with a yellow halo. Similar to early blight but spots can appear on any leaf. Fruit may get sunken spots.",
+      "causes": "The fungus survives on crop debris and has many host plants. Warm, humid weather and dense canopies favour it.",
+      "treatment": "Remove infected leaves and apply fungicides registered for target spot at label intervals.",
+      "prevention": "Rotate crops, remove debris, improve air flow by pruning and staking, and avoid overhead irrigation.",
+      "bn": {
+        "disease": "টার্গেট স্পট (চক্রাকার দাগ রোগ)",
+        "symptoms": "হালকা মাঝখান ও বৃত্তাকার বলয়যুক্ত বাদামি দাগ হয়, কখনো হলুদ আভাসহ। আগাম ধসার মতো দেখায়, তবে যেকোনো পাতায় হতে পারে। ফলে বসে যাওয়া দাগ হতে পারে।",
+        "causes": "ছত্রাকটি ফসলের অবশিষ্টাংশে বেঁচে থাকে এবং এর অনেক পোষক গাছ আছে। গরম, আর্দ্র আবহাওয়া ও ঘন গাছ এতে সহায়ক।",
+        "treatment": "আক্রান্ত পাতা সরিয়ে ফেলুন এবং টার্গেট স্পটের জন্য অনুমোদিত ছত্রাকনাশক লেবেলের বিরতিতে প্রয়োগ করুন।",
+        "prevention": "শস্য পর্যায় মানুন, অবশিষ্টাংশ সরিয়ে ফেলুন, ছাঁটাই ও খুঁটি দিয়ে বাতাস চলাচল বাড়ান এবং উপর থেকে সেচ এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Tomato yellow leaf curl virus",
+      "aliases": [
+        "Tomato_Yellow_Leaf_Curl_Virus",
+        "Tomato Yellow Leaf Curl Virus",
+        "Yellow leaf curl virus",
+        "TYLCV"
+      ],
+      "pathogen": "Virus: Tomato yellow leaf curl virus (begomovirus), spread by whitefly (Bemisia tabaci)",
+      "symptoms": "Young leaves curl upward and inward, are small, with yellow edges between veins. Plants are stunted and bushy, and flowers drop so few fruit form.",
+      "causes": "Whiteflies pick up the virus from infected plants or weeds and transmit it while feeding. Warm weather with high whitefly numbers increases spread.",
+      "treatment": "There is no cure. Remove and destroy infected plants promptly (bag them first to trap whiteflies) and control whiteflies.",
+      "prevention": "Grow resistant varieties, use insect-proof nets in nurseries, use yellow sticky traps, remove weed hosts, and avoid planting next to infected fields.",
+      "bn": {
+        "disease": "টমেটোর হলুদ পাতা কোঁকড়ানো ভাইরাস (TYLCV)",
+        "symptoms": "কচি পাতা উপরে ও ভেতরের দিকে কুঁকড়ে যায়, ছোট হয় এবং কিনারা হলুদ হয়। গাছ খাটো ও ঝোপালো হয়, ফুল ঝরে যায় তাই ফল কম ধরে।",
+        "causes": "সাদা মাছি আক্রান্ত গাছ বা আগাছা থেকে ভাইরাস নিয়ে খাওয়ার সময় সুস্থ গাছে ছড়ায়। গরম আবহাওয়ায় সাদা মাছি বেশি থাকলে বিস্তার বাড়ে।",
+        "treatment": "এর কোনো প্রতিকার নেই। আক্রান্ত গাছ দ্রুত তুলে নষ্ট করুন (সাদা মাছি আটকাতে আগে ব্যাগে ভরে নিন) এবং সাদা মাছি দমন করুন।",
+        "prevention": "প্রতিরোধী জাত লাগান, বীজতলায় পোকারোধী নেট ব্যবহার করুন, হলুদ আঠালো ফাঁদ দিন, আগাছা পোষক সরিয়ে ফেলুন এবং আক্রান্ত জমির পাশে চাষ এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Tomato",
+      "disease": "Tomato mosaic virus",
+      "aliases": [
+        "Tomato_mosaic_virus",
+        "Mosaic virus",
+        "ToMV"
+      ],
+      "pathogen": "Virus: Tomato mosaic virus (tobamovirus)",
+      "symptoms": "Light and dark green mosaic or mottling on leaves, leaf distortion or narrow 'fern-like' leaves, stunting, and uneven fruit ripening.",
+      "causes": "A very stable virus spread by contact: hands, tools, clothing, infected seed and plant debris. It can survive for a long time on surfaces.",
+      "treatment": "There is no cure. Remove infected plants and disinfect tools, stakes and hands.",
+      "prevention": "Use certified or treated seed and resistant varieties, wash hands and disinfect tools often, avoid tobacco products near plants, and control weeds.",
+      "bn": {
+        "disease": "টমেটো মোজাইক ভাইরাস",
+        "symptoms": "পাতায় হালকা ও গাঢ় সবুজের মোজাইক বা ছোপ দাগ, পাতা বিকৃত বা সরু 'ফার্নের মতো' হয়ে যাওয়া, গাছ খাটো হওয়া এবং ফল অসমভাবে পাকা।",
+        "causes": "অত্যন্ত স্থায়ী এই ভাইরাস স্পর্শের মাধ্যমে ছড়ায়: হাত, যন্ত্রপাতি, কাপড়, আক্রান্ত বীজ ও গাছের অবশিষ্টাংশ। এটি বিভিন্ন পৃষ্ঠে দীর্ঘ সময় বেঁচে থাকে।",
+        "treatment": "এর কোনো প্রতিকার নেই। আক্রান্ত গাছ তুলে ফেলুন এবং যন্ত্রপাতি, খুঁটি ও হাত জীবাণুমুক্ত করুন।",
+        "prevention": "প্রত্যয়িত বা শোধিত বীজ ও প্রতিরোধী জাত ব্যবহার করুন, ঘন ঘন হাত ধুয়ে যন্ত্র জীবাণুমুক্ত করুন, গাছের কাছে তামাক ব্যবহার এড়িয়ে চলুন এবং আগাছা দমন করুন।"
+      }
+    },
+    {
+      "plant": "Soybean",
+      "disease": "Soybean rust",
+      "aliases": [
+        "Rust",
+        "Asian soybean rust"
+      ],
+      "pathogen": "Fungus: Phakopsora pachyrhizi",
+      "symptoms": "Small tan to reddish-brown lesions, mostly on the underside of lower leaves, with tiny raised pustules releasing light-coloured spores. Leaves yellow and drop early.",
+      "causes": "Wind-blown spores. Long leaf-wetness periods and moderate temperatures favour infection.",
+      "treatment": "Fungicides registered for soybean rust are most effective when applied at first detection, typically during flowering to pod set.",
+      "prevention": "Scout regularly once rust is reported in the region, use tolerant varieties, and plant early where appropriate.",
+      "bn": {
+        "disease": "সয়াবিনের মরিচা রোগ",
+        "symptoms": "মূলত নিচের পাতার পেছনে ছোট তামাটে থেকে লালচে-বাদামি দাগ হয়, তাতে হালকা রঙের রেণুযুক্ত ক্ষুদ্র উঁচু ফুসকুড়ি থাকে। পাতা হলুদ হয়ে আগেভাগে ঝরে যায়।",
+        "causes": "বাতাসে ভাসমান রেণু। দীর্ঘ সময় পাতা ভেজা থাকা ও মাঝারি তাপমাত্রা আক্রমণে সহায়ক।",
+        "treatment": "প্রথম শনাক্তের সময়, সাধারণত ফুল আসা থেকে শুঁটি ধরার সময়ে, অনুমোদিত ছত্রাকনাশক প্রয়োগ সবচেয়ে কার্যকর।",
+        "prevention": "এলাকায় মরিচা দেখা দিলে নিয়মিত জমি পর্যবেক্ষণ করুন, সহনশীল জাত ব্যবহার করুন এবং উপযুক্ত হলে আগাম বপন করুন।"
+      }
+    },
+    {
+      "plant": "Soybean",
+      "disease": "Frogeye leaf spot",
+      "aliases": [
+        "Frogeye"
+      ],
+      "pathogen": "Fungus: Cercospora sojina",
+      "symptoms": "Small round to angular spots with grey to tan centres and dark reddish-brown borders on upper leaves.",
+      "causes": "Survives on infected residue and seed. Warm, humid weather favours spread.",
+      "treatment": "Fungicides registered for frogeye leaf spot can be used on susceptible varieties when disease appears in early reproductive stages.",
+      "prevention": "Use resistant varieties, rotate crops and plant clean seed.",
+      "bn": {
+        "disease": "ব্যাঙচোখা পাতা দাগ রোগ (ফ্রগআই)",
+        "symptoms": "উপরের পাতায় ছোট গোল থেকে কৌণিক দাগ হয়, মাঝখান ধূসর বা তামাটে এবং কিনারা গাঢ় লালচে-বাদামি।",
+        "causes": "আক্রান্ত অবশিষ্টাংশ ও বীজে বেঁচে থাকে। গরম, আর্দ্র আবহাওয়ায় ছড়ায়।",
+        "treatment": "সংবেদনশীল জাতে প্রজনন পর্যায়ের শুরুতে রোগ দেখা দিলে অনুমোদিত ছত্রাকনাশক ব্যবহার করা যায়।",
+        "prevention": "প্রতিরোধী জাত ব্যবহার করুন, শস্য পর্যায় মানুন এবং রোগমুক্ত বীজ বপন করুন।"
+      }
+    },
+    {
+      "plant": "Rice",
+      "disease": "Blast",
+      "aliases": [
+        "Leaf blast",
+        "Rice blast",
+        "Neck blast",
+        "Leaf_blast"
+      ],
+      "pathogen": "Fungus: Magnaporthe oryzae (Pyricularia oryzae)",
+      "symptoms": "Diamond or spindle-shaped leaf lesions with grey or whitish centres and brown borders. Severe cases kill leaves; neck infection makes panicles break and stay empty.",
+      "causes": "Airborne spores. High nitrogen, long leaf wetness, high humidity, and cool nights with warm days favour the disease.",
+      "treatment": "Apply fungicides registered for rice blast (for example tricyclazole where approved) at early symptoms and at booting to heading when risk is high.",
+      "prevention": "Grow resistant varieties, use balanced nitrogen in split doses, avoid water stress, and use clean seed.",
+      "bn": {
+        "disease": "ব্লাস্ট রোগ",
+        "symptoms": "পাতায় চোখের মতো বা মাকু আকৃতির দাগ হয়, মাঝখান ধূসর বা সাদাটে ও কিনারা বাদামি। বেশি আক্রমণে পাতা মরে যায়; শিষের গোড়ায় (নেক) আক্রমণে শিষ ভেঙে পড়ে ও ধান চিটা হয়।",
+        "causes": "বাতাসে ভাসমান রেণু। অতিরিক্ত নাইট্রোজেন (ইউরিয়া), দীর্ঘ সময় পাতা ভেজা থাকা, উচ্চ আর্দ্রতা এবং রাতে ঠান্ডা ও দিনে গরম আবহাওয়া এ রোগ বাড়ায়।",
+        "treatment": "প্রথম লক্ষণে এবং ঝুঁকি বেশি থাকলে থোড় থেকে শিষ বের হওয়ার সময় ব্লাস্টের জন্য অনুমোদিত ছত্রাকনাশক (যেমন অনুমোদিত হলে ট্রাইসাইক্লাজোল) প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত চাষ করুন, ইউরিয়া কয়েক কিস্তিতে সুষমভাবে দিন, জমিতে পানির ঘাটতি হতে দেবেন না এবং রোগমুক্ত বীজ ব্যবহার করুন।"
+      }
+    },
+    {
+      "plant": "Rice",
+      "disease": "Brown spot",
+      "aliases": [
+        "Brown_spot",
+        "Brownspot"
+      ],
+      "pathogen": "Fungus: Bipolaris oryzae (Cochliobolus miyabeanus)",
+      "symptoms": "Small oval to round brown spots with grey centres and a yellow halo on leaves; dark spots on grains.",
+      "causes": "Seed-borne and favoured by poor or unbalanced soil nutrition (especially potassium and silicon deficiency) and drought stress.",
+      "treatment": "Correct nutrient deficiencies and apply fungicides registered for brown spot if disease is severe.",
+      "prevention": "Use clean or treated seed, balanced fertilisation including potassium, and maintain good water management.",
+      "bn": {
+        "disease": "বাদামি দাগ রোগ",
+        "symptoms": "পাতায় ছোট ডিম্বাকার থেকে গোল বাদামি দাগ হয়, মাঝখান ধূসর ও চারপাশে হলুদ আভা; ধানের দানায় কালো দাগ পড়ে।",
+        "causes": "বীজবাহিত রোগ; অনুর্বর বা অসম পুষ্টির মাটি (বিশেষ করে পটাশ ও সিলিকনের ঘাটতি) এবং খরার চাপে বাড়ে।",
+        "treatment": "পুষ্টির ঘাটতি পূরণ করুন এবং রোগ বেশি হলে বাদামি দাগের জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "রোগমুক্ত বা শোধিত বীজ ব্যবহার করুন, পটাশসহ সুষম সার দিন এবং সঠিক পানি ব্যবস্থাপনা করুন।"
+      }
+    },
+    {
+      "plant": "Rice",
+      "disease": "Bacterial leaf blight",
+      "aliases": [
+        "Bacterial_leaf_blight",
+        "Bacterial blight",
+        "BLB"
+      ],
+      "pathogen": "Bacterium: Xanthomonas oryzae pv. oryzae",
+      "symptoms": "Water-soaked streaks from leaf tips and edges that turn yellow to white with wavy margins. Seedlings may wilt and die ('kresek').",
+      "causes": "Spread by irrigation water, rain, wind and infected stubble. Favoured by high nitrogen, flooding and storms.",
+      "treatment": "No highly effective chemical cure. Drain fields temporarily, avoid extra nitrogen, and follow local extension advice on any registered bactericides.",
+      "prevention": "Grow resistant varieties, use balanced nitrogen, keep fields and bunds clean, and destroy infected stubble.",
+      "bn": {
+        "disease": "ব্যাকটেরিয়াজনিত পাতা পোড়া রোগ (বিএলবি)",
+        "symptoms": "পাতার আগা ও কিনারা থেকে পানিভেজা দাগ শুরু হয়ে ঢেউ খেলানো কিনারাসহ হলুদ থেকে সাদাটে হয়ে যায়। চারা অবস্থায় গাছ নেতিয়ে মরে যেতে পারে ('ক্রিসেক')।",
+        "causes": "সেচের পানি, বৃষ্টি, বাতাস ও আক্রান্ত নাড়ার মাধ্যমে ছড়ায়। অতিরিক্ত নাইট্রোজেন, জলাবদ্ধতা ও ঝড়ো আবহাওয়ায় বাড়ে।",
+        "treatment": "খুব কার্যকর রাসায়নিক প্রতিকার নেই। সাময়িকভাবে জমির পানি সরিয়ে দিন, অতিরিক্ত ইউরিয়া দেবেন না এবং কোনো অনুমোদিত ব্যাকটেরিয়ানাশক ব্যবহারে স্থানীয় কৃষি কর্মকর্তার পরামর্শ নিন।",
+        "prevention": "প্রতিরোধী জাত চাষ করুন, সুষম নাইট্রোজেন দিন, জমি ও আইল পরিষ্কার রাখুন এবং আক্রান্ত নাড়া নষ্ট করুন।"
+      }
+    },
+    {
+      "plant": "Rice",
+      "disease": "Tungro",
+      "aliases": [
+        "Rice tungro"
+      ],
+      "pathogen": "Virus complex (RTBV and RTSV), spread by green leafhoppers (Nephotettix spp.)",
+      "symptoms": "Yellow to orange discolouration starting from leaf tips, stunted plants with fewer tillers, and delayed flowering.",
+      "causes": "Leafhoppers carry the viruses from infected plants and ratoons to healthy plants.",
+      "treatment": "No cure. Remove infected plants and manage leafhopper populations as advised locally.",
+      "prevention": "Use resistant varieties, synchronise planting with neighbours, plough under stubble, and avoid staggered planting.",
+      "bn": {
+        "disease": "টুংরো রোগ",
+        "symptoms": "পাতার আগা থেকে হলুদ থেকে কমলা রং ধরে, গাছ খাটো হয়, কুশি কম হয় এবং ফুল আসতে দেরি হয়।",
+        "causes": "সবুজ পাতাফড়িং আক্রান্ত গাছ ও মুড়ি ধান থেকে ভাইরাস নিয়ে সুস্থ গাছে ছড়ায়।",
+        "treatment": "এর কোনো প্রতিকার নেই। আক্রান্ত গাছ তুলে ফেলুন এবং স্থানীয় পরামর্শ অনুযায়ী পাতাফড়িং দমন করুন।",
+        "prevention": "প্রতিরোধী জাত লাগান, প্রতিবেশীদের সাথে একই সময়ে রোপণ করুন, নাড়া চাষ দিয়ে মাটিতে মিশিয়ে দিন এবং আগে-পরে রোপণ এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Rice",
+      "disease": "Sheath blight",
+      "aliases": [
+        "Sheath_blight"
+      ],
+      "pathogen": "Fungus: Rhizoctonia solani",
+      "symptoms": "Oval greenish-grey lesions with brown borders on leaf sheaths near the waterline that spread upward and join into large blotches.",
+      "causes": "Soil-borne sclerotia float on irrigation water. Dense planting, high nitrogen and warm humid weather favour it.",
+      "treatment": "Apply fungicides registered for sheath blight when lesions reach upper sheaths.",
+      "prevention": "Avoid very dense planting and excess nitrogen, remove weeds and infected stubble.",
+      "bn": {
+        "disease": "খোল পোড়া রোগ (শিথ ব্লাইট)",
+        "symptoms": "পানির উপরিতলের কাছে পাতার খোলে ডিম্বাকার সবুজাভ-ধূসর দাগ হয়, কিনারা বাদামি; দাগ উপরের দিকে ছড়িয়ে মিলে বড় ছোপ তৈরি করে।",
+        "causes": "মাটিতে থাকা ছত্রাকের গুটি সেচের পানিতে ভেসে বেড়ায়। ঘন রোপণ, অতিরিক্ত নাইট্রোজেন এবং গরম আর্দ্র আবহাওয়া এতে সহায়ক।",
+        "treatment": "দাগ উপরের খোলে পৌঁছালে খোল পোড়ার জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "খুব ঘন রোপণ ও অতিরিক্ত নাইট্রোজেন এড়িয়ে চলুন, আগাছা ও আক্রান্ত নাড়া সরিয়ে ফেলুন।"
+      }
+    },
+    {
+      "plant": "Rice",
+      "disease": "Leaf smut",
+      "aliases": [
+        "Leaf_smut"
+      ],
+      "pathogen": "Fungus: Entyloma oryzae",
+      "symptoms": "Small, slightly raised, black linear or angular spots on both sides of the leaf; heavily infected leaf tips may turn yellow and split.",
+      "causes": "Survives on infected leaf debris; spores spread by wind and water. Usually minor, more common with high nitrogen.",
+      "treatment": "Usually no treatment needed; fungicides applied for other rice leaf diseases also reduce it.",
+      "prevention": "Use balanced nitrogen, remove infected stubble and grow tolerant varieties.",
+      "bn": {
+        "disease": "পাতার স্মাট রোগ (লিফ স্মাট)",
+        "symptoms": "পাতার দুই পাশে ছোট, সামান্য উঁচু, কালো লম্বাটে বা কৌণিক দাগ হয়; বেশি আক্রান্ত পাতার আগা হলুদ হয়ে চিরে যেতে পারে।",
+        "causes": "আক্রান্ত পাতার অবশিষ্টাংশে বেঁচে থাকে; বাতাস ও পানিতে রেণু ছড়ায়। সাধারণত সামান্য ক্ষতি করে, বেশি নাইট্রোজেনে বাড়ে।",
+        "treatment": "সাধারণত চিকিৎসার প্রয়োজন হয় না; ধানের অন্য পাতার রোগের জন্য দেওয়া ছত্রাকনাশকেও এটি কমে।",
+        "prevention": "সুষম নাইট্রোজেন দিন, আক্রান্ত নাড়া সরিয়ে ফেলুন এবং সহনশীল জাত চাষ করুন।"
+      }
+    },
+    {
+      "plant": "Wheat",
+      "disease": "Leaf rust",
+      "aliases": [
+        "Brown rust",
+        "Leaf_rust",
+        "Brown_rust"
+      ],
+      "pathogen": "Fungus: Puccinia triticina",
+      "symptoms": "Small, round, orange-brown pustules scattered mostly on the upper leaf surface.",
+      "causes": "Wind-blown spores; moderate temperatures and dew or rain favour infection.",
+      "treatment": "Fungicides registered for wheat rusts applied when pustules appear on upper leaves before flowering.",
+      "prevention": "Grow resistant varieties, avoid very late sowing, and remove volunteer wheat.",
+      "bn": {
+        "disease": "পাতার মরিচা রোগ (বাদামি মরিচা)",
+        "symptoms": "পাতার উপরের দিকে ছোট, গোল, কমলা-বাদামি ফুসকুড়ি ছড়িয়ে থাকে।",
+        "causes": "বাতাসে ভাসমান রেণু; মাঝারি তাপমাত্রা এবং শিশির বা বৃষ্টি আক্রমণে সহায়ক।",
+        "treatment": "ফুল আসার আগে উপরের পাতায় ফুসকুড়ি দেখা দিলে গমের মরিচা রোগের জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত চাষ করুন, খুব নাবিতে বপন এড়িয়ে চলুন এবং স্বতঃস্ফূর্ত গম গাছ সরিয়ে ফেলুন।"
+      }
+    },
+    {
+      "plant": "Wheat",
+      "disease": "Yellow rust",
+      "aliases": [
+        "Stripe rust",
+        "Yellow_rust",
+        "Stripe_rust"
+      ],
+      "pathogen": "Fungus: Puccinia striiformis f. sp. tritici",
+      "symptoms": "Yellow to orange pustules arranged in long stripes between leaf veins.",
+      "causes": "Wind-blown spores; cool, moist weather favours it.",
+      "treatment": "Fungicides registered for stripe rust at first detection on susceptible varieties.",
+      "prevention": "Grow resistant varieties and scout early in cool, wet seasons.",
+      "bn": {
+        "disease": "হলুদ মরিচা রোগ (স্ট্রাইপ রাস্ট)",
+        "symptoms": "পাতার শিরার মাঝে লম্বা ডোরায় সারিবদ্ধ হলুদ থেকে কমলা ফুসকুড়ি হয়।",
+        "causes": "বাতাসে ভাসমান রেণু; ঠান্ডা ও ভেজা আবহাওয়ায় বাড়ে।",
+        "treatment": "সংবেদনশীল জাতে প্রথম শনাক্তেই হলুদ মরিচার জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত চাষ করুন এবং ঠান্ডা ভেজা মৌসুমে আগেভাগে জমি পর্যবেক্ষণ করুন।"
+      }
+    },
+    {
+      "plant": "Wheat",
+      "disease": "Stem rust",
+      "aliases": [
+        "Black rust",
+        "Stem_rust"
+      ],
+      "pathogen": "Fungus: Puccinia graminis f. sp. tritici",
+      "symptoms": "Elongated, dark reddish-brown pustules on stems and leaves that tear the plant surface.",
+      "causes": "Wind-blown spores; warm, humid weather favours it.",
+      "treatment": "Fungicides registered for wheat rusts at early detection.",
+      "prevention": "Use resistant varieties and remove volunteer wheat and alternate hosts where relevant.",
+      "bn": {
+        "disease": "কাণ্ডের মরিচা রোগ (কালো মরিচা)",
+        "symptoms": "কাণ্ড ও পাতায় লম্বাটে, গাঢ় লালচে-বাদামি ফুসকুড়ি হয় যা গাছের উপরের আবরণ ফাটিয়ে বের হয়।",
+        "causes": "বাতাসে ভাসমান রেণু; গরম ও আর্দ্র আবহাওয়ায় বাড়ে।",
+        "treatment": "প্রথম শনাক্তেই গমের মরিচা রোগের জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত ব্যবহার করুন এবং স্বতঃস্ফূর্ত গম গাছ ও প্রযোজ্য বিকল্প পোষক সরিয়ে ফেলুন।"
+      }
+    },
+    {
+      "plant": "Wheat",
+      "disease": "Septoria leaf blotch",
+      "aliases": [
+        "Septoria",
+        "Septoria tritici blotch",
+        "Septoria_leaf_blotch"
+      ],
+      "pathogen": "Fungus: Zymoseptoria tritici",
+      "symptoms": "Tan to brown irregular blotches, often bounded by veins, containing small black dots (pycnidia).",
+      "causes": "Survives on stubble; rain splash spreads spores in cool, wet weather.",
+      "treatment": "Fungicides registered for Septoria applied to protect the upper leaves.",
+      "prevention": "Use resistant varieties, rotate crops and manage stubble.",
+      "bn": {
+        "disease": "সেপটোরিয়া পাতা ঝলসা রোগ",
+        "symptoms": "পাতায় তামাটে থেকে বাদামি অনিয়মিত ছোপ হয়, প্রায়ই শিরা দিয়ে সীমাবদ্ধ, ভেতরে ছোট কালো বিন্দু থাকে।",
+        "causes": "নাড়ায় বেঁচে থাকে; ঠান্ডা ও ভেজা আবহাওয়ায় বৃষ্টির ছিটায় রেণু ছড়ায়।",
+        "treatment": "উপরের পাতা রক্ষায় সেপটোরিয়ার জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত ব্যবহার করুন, শস্য পর্যায় মানুন এবং নাড়া ব্যবস্থাপনা করুন।"
+      }
+    },
+    {
+      "plant": "Wheat",
+      "disease": "Powdery mildew",
+      "aliases": [
+        "Powdery_mildew"
+      ],
+      "pathogen": "Fungus: Blumeria graminis f. sp. tritici",
+      "symptoms": "White to grey fluffy patches on leaves and stems, later with small black dots.",
+      "causes": "Wind-blown spores; dense, lush crops with high nitrogen and humid conditions.",
+      "treatment": "Fungicides registered for powdery mildew when infection spreads to upper leaves.",
+      "prevention": "Use resistant varieties and avoid excess nitrogen and very dense sowing.",
+      "bn": {
+        "disease": "পাউডারি মিলডিউ (সাদা গুঁড়া রোগ)",
+        "symptoms": "পাতা ও কাণ্ডে সাদা থেকে ধূসর তুলার মতো ছোপ হয়, পরে তাতে ছোট কালো বিন্দু দেখা যায়।",
+        "causes": "বাতাসে ভাসমান রেণু; বেশি নাইট্রোজেনে ঘন, সতেজ ফসল এবং আর্দ্র অবস্থায় বাড়ে।",
+        "treatment": "সংক্রমণ উপরের পাতায় ছড়ালে পাউডারি মিলডিউর জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "প্রতিরোধী জাত ব্যবহার করুন এবং অতিরিক্ত নাইট্রোজেন ও খুব ঘন বপন এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Wheat",
+      "disease": "Wheat blast",
+      "aliases": [
+        "Blast",
+        "Wheat_blast"
+      ],
+      "pathogen": "Fungus: Magnaporthe oryzae pathotype Triticum",
+      "symptoms": "Bleached, partly or fully empty spikes above an infection point on the rachis; eye-shaped grey lesions with dark borders may appear on leaves.",
+      "causes": "Spores spread by wind and infected seed; warm, humid weather at heading favours it.",
+      "treatment": "Fungicides registered for wheat blast applied preventively around heading in high-risk areas, following local advice.",
+      "prevention": "Use tolerant varieties and treated seed, adjust sowing dates to avoid hot humid heading, and follow regional advisories.",
+      "bn": {
+        "disease": "গমের ব্লাস্ট রোগ",
+        "symptoms": "সংক্রমণের স্থান থেকে উপরের শিষ আংশিক বা পুরোপুরি সাদা ও চিটা হয়ে যায়; পাতায় গাঢ় কিনারাসহ চোখের মতো ধূসর দাগ দেখা দিতে পারে।",
+        "causes": "রেণু বাতাসে ও আক্রান্ত বীজের মাধ্যমে ছড়ায়; শিষ বের হওয়ার সময় গরম ও আর্দ্র আবহাওয়ায় বাড়ে।",
+        "treatment": "ঝুঁকিপূর্ণ এলাকায় স্থানীয় পরামর্শ অনুযায়ী শিষ বের হওয়ার আগে-পরে গমের ব্লাস্টের জন্য অনুমোদিত ছত্রাকনাশক প্রতিরোধক হিসেবে প্রয়োগ করুন।",
+        "prevention": "সহনশীল জাত ও শোধিত বীজ ব্যবহার করুন, শিষ বের হওয়ার সময় গরম-আর্দ্র আবহাওয়া এড়াতে বপনের সময় ঠিক করুন এবং আঞ্চলিক সতর্কবার্তা মেনে চলুন।"
+      }
+    },
+    {
+      "plant": "Cotton",
+      "disease": "Bacterial blight",
+      "aliases": [
+        "Bacterial_blight",
+        "Angular leaf spot",
+        "Black arm"
+      ],
+      "pathogen": "Bacterium: Xanthomonas citri pv. malvacearum",
+      "symptoms": "Angular, water-soaked spots bounded by veins that turn brown-black; black lesions on stems ('black arm') and bolls.",
+      "causes": "Seed-borne and residue-borne; spread by rain splash and wind in warm, humid weather.",
+      "treatment": "Remove infected plant parts; copper-based products registered locally may limit spread.",
+      "prevention": "Use acid-delinted or treated seed, resistant varieties, crop rotation and residue destruction.",
+      "bn": {
+        "disease": "ব্যাকটেরিয়াজনিত ব্লাইট (কৌণিক পাতা দাগ)",
+        "symptoms": "শিরা দিয়ে সীমাবদ্ধ কৌণিক, পানিভেজা দাগ হয় যা বাদামি-কালো হয়ে যায়; কাণ্ডে ('ব্ল্যাক আর্ম') ও গুটিতে কালো দাগ হয়।",
+        "causes": "বীজ ও অবশিষ্টাংশবাহিত; গরম আর্দ্র আবহাওয়ায় বৃষ্টির ছিটা ও বাতাসে ছড়ায়।",
+        "treatment": "আক্রান্ত অংশ সরিয়ে ফেলুন; স্থানীয়ভাবে অনুমোদিত কপারভিত্তিক পণ্য বিস্তার কমাতে পারে।",
+        "prevention": "শোধিত বীজ ও প্রতিরোধী জাত ব্যবহার করুন, শস্য পর্যায় মানুন এবং অবশিষ্টাংশ নষ্ট করুন।"
+      }
+    },
+    {
+      "plant": "Cotton",
+      "disease": "Leaf curl virus",
+      "aliases": [
+        "Cotton leaf curl",
+        "Leaf_curl",
+        "CLCuD",
+        "Curl virus"
+      ],
+      "pathogen": "Virus: Cotton leaf curl begomoviruses, spread by whitefly (Bemisia tabaci)",
+      "symptoms": "Upward or downward curling of leaves, thickened dark veins, and small leaf-like outgrowths (enations) on the underside; stunted plants.",
+      "causes": "Whiteflies carry the virus from infected plants and weeds.",
+      "treatment": "No cure. Remove infected plants early and manage whiteflies.",
+      "prevention": "Use tolerant varieties, remove weed hosts, and monitor and manage whitefly populations.",
+      "bn": {
+        "disease": "তুলার পাতা কোঁকড়ানো ভাইরাস",
+        "symptoms": "পাতা উপরে বা নিচের দিকে কুঁকড়ে যায়, শিরা মোটা ও গাঢ় হয়, পাতার নিচে ছোট পাতার মতো বৃদ্ধি দেখা যায়; গাছ খাটো হয়।",
+        "causes": "সাদা মাছি আক্রান্ত গাছ ও আগাছা থেকে ভাইরাস ছড়ায়।",
+        "treatment": "এর কোনো প্রতিকার নেই। আক্রান্ত গাছ দ্রুত তুলে ফেলুন এবং সাদা মাছি দমন করুন।",
+        "prevention": "সহনশীল জাত ব্যবহার করুন, আগাছা পোষক সরিয়ে ফেলুন এবং সাদা মাছির সংখ্যা পর্যবেক্ষণ ও নিয়ন্ত্রণ করুন।"
+      }
+    },
+    {
+      "plant": "Cotton",
+      "disease": "Alternaria leaf spot",
+      "aliases": [
+        "Alternaria",
+        "Leaf spot"
+      ],
+      "pathogen": "Fungus: Alternaria macrospora and A. alternata",
+      "symptoms": "Brown circular spots with concentric rings, often with a purple margin, mainly on older leaves; leaves may drop.",
+      "causes": "Survives on residue; favoured by humid weather and plant stress, especially potassium deficiency.",
+      "treatment": "Fungicides registered for cotton leaf spots if disease spreads rapidly.",
+      "prevention": "Balanced fertilisation with adequate potassium, crop rotation and residue removal.",
+      "bn": {
+        "disease": "অল্টারনারিয়া পাতা দাগ রোগ",
+        "symptoms": "মূলত পুরনো পাতায় বৃত্তাকার বলয়যুক্ত গোল বাদামি দাগ হয়, প্রায়ই কিনারা বেগুনি; পাতা ঝরে যেতে পারে।",
+        "causes": "অবশিষ্টাংশে বেঁচে থাকে; আর্দ্র আবহাওয়া ও গাছের চাপে, বিশেষ করে পটাশের ঘাটতিতে বাড়ে।",
+        "treatment": "রোগ দ্রুত ছড়ালে তুলার পাতা দাগের জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "পর্যাপ্ত পটাশসহ সুষম সার দিন, শস্য পর্যায় মানুন এবং অবশিষ্টাংশ সরিয়ে ফেলুন।"
+      }
+    },
+    {
+      "plant": "Sugarcane",
+      "disease": "Red rot",
+      "aliases": [
+        "Red_rot"
+      ],
+      "pathogen": "Fungus: Colletotrichum falcatum",
+      "symptoms": "Red lesions with straw-coloured centres on the leaf midrib; inside the stalk, red tissue with white cross-bands; leaves dry from the top and the cane withers.",
+      "causes": "Spread mainly through infected setts (seed cane), irrigation water and soil residue.",
+      "treatment": "No cure for infected stools; uproot and destroy them.",
+      "prevention": "Plant healthy, treated setts of resistant varieties, rotate crops and avoid waterlogging.",
+      "bn": {
+        "disease": "লাল পচা রোগ",
+        "symptoms": "পাতার মধ্যশিরায় খড়রঙা মাঝখানসহ লাল দাগ হয়; কাণ্ড চিরলে ভেতরে সাদা আড়াআড়ি দাগসহ লাল টিস্যু দেখা যায়; পাতা উপর থেকে শুকিয়ে আখ মরে যায়।",
+        "causes": "প্রধানত আক্রান্ত বীজখণ্ড (সেট), সেচের পানি ও মাটির অবশিষ্টাংশের মাধ্যমে ছড়ায়।",
+        "treatment": "আক্রান্ত ঝাড়ের প্রতিকার নেই; তুলে নষ্ট করুন।",
+        "prevention": "প্রতিরোধী জাতের সুস্থ, শোধিত সেট লাগান, শস্য পর্যায় মানুন এবং জলাবদ্ধতা এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Sugarcane",
+      "disease": "Mosaic",
+      "aliases": [
+        "Sugarcane mosaic",
+        "Mosaic virus"
+      ],
+      "pathogen": "Virus: Sugarcane mosaic virus and related potyviruses, spread by aphids and infected setts",
+      "symptoms": "Light green to yellow streaks and patches alternating with normal green on young leaves.",
+      "causes": "Infected seed cane and aphids feeding on infected plants and grass weeds.",
+      "treatment": "No cure; rogue out infected clumps.",
+      "prevention": "Use virus-free seed cane and resistant varieties, and control grass weed hosts.",
+      "bn": {
+        "disease": "মোজাইক রোগ",
+        "symptoms": "কচি পাতায় স্বাভাবিক সবুজের মাঝে হালকা সবুজ থেকে হলুদ ডোরা ও ছোপ দেখা যায়।",
+        "causes": "আক্রান্ত বীজআখ এবং আক্রান্ত গাছ ও ঘাসজাতীয় আগাছায় খাওয়া জাবপোকা।",
+        "treatment": "এর কোনো প্রতিকার নেই; আক্রান্ত ঝাড় তুলে ফেলুন।",
+        "prevention": "ভাইরাসমুক্ত বীজআখ ও প্রতিরোধী জাত ব্যবহার করুন এবং ঘাসজাতীয় আগাছা দমন করুন।"
+      }
+    },
+    {
+      "plant": "Sugarcane",
+      "disease": "Rust",
+      "aliases": [
+        "Brown rust",
+        "Orange rust"
+      ],
+      "pathogen": "Fungi: Puccinia melanocephala (brown rust) and P. kuehnii (orange rust)",
+      "symptoms": "Small elongated yellowish spots that become brown or orange pustules on both leaf surfaces.",
+      "causes": "Wind-blown spores; warm, humid weather favours spread.",
+      "treatment": "Fungicides registered for sugarcane rust where economically justified.",
+      "prevention": "Grow resistant varieties and maintain balanced nutrition.",
+      "bn": {
+        "disease": "মরিচা রোগ",
+        "symptoms": "পাতার উভয় পাশে ছোট লম্বাটে হলুদাভ দাগ হয় যা বাদামি বা কমলা ফুসকুড়িতে পরিণত হয়।",
+        "causes": "বাতাসে ভাসমান রেণু; গরম ও আর্দ্র আবহাওয়ায় বাড়ে।",
+        "treatment": "অর্থনৈতিকভাবে যুক্তিসঙ্গত হলে আখের মরিচা রোগের জন্য অনুমোদিত ছত্রাকনাশক ব্যবহার করুন।",
+        "prevention": "প্রতিরোধী জাত চাষ করুন এবং সুষম পুষ্টি বজায় রাখুন।"
+      }
+    },
+    {
+      "plant": "Sugarcane",
+      "disease": "Yellow leaf",
+      "aliases": [
+        "Yellow leaf disease",
+        "Yellow_leaf"
+      ],
+      "pathogen": "Virus: Sugarcane yellow leaf virus, spread by aphids and infected setts",
+      "symptoms": "Yellowing of the midrib on the underside of older leaves that spreads to the leaf blade.",
+      "causes": "Aphid transmission and planting infected seed cane.",
+      "treatment": "No cure; replace infected stock.",
+      "prevention": "Use healthy (tissue-culture) seed cane and resistant varieties.",
+      "bn": {
+        "disease": "হলুদ পাতা রোগ",
+        "symptoms": "পুরনো পাতার নিচের দিকে মধ্যশিরা হলুদ হয়ে যায় এবং তা পাতার ফলকে ছড়ায়।",
+        "causes": "জাবপোকার মাধ্যমে এবং আক্রান্ত বীজআখ রোপণে ছড়ায়।",
+        "treatment": "এর কোনো প্রতিকার নেই; আক্রান্ত চারা বদলে ফেলুন।",
+        "prevention": "সুস্থ (টিস্যু কালচার) বীজআখ ও প্রতিরোধী জাত ব্যবহার করুন।"
+      }
+    },
+    {
+      "plant": "Mango",
+      "disease": "Anthracnose",
+      "aliases": [],
+      "pathogen": "Fungus: Colletotrichum gloeosporioides",
+      "symptoms": "Dark brown to black irregular spots on leaves, blackened flowers (blossom blight), and black sunken spots on ripening fruit.",
+      "causes": "Spores spread by rain splash from infected leaves, twigs and flowers; wet weather during flowering is critical.",
+      "treatment": "Prune infected twigs and apply fungicides registered for mango anthracnose during flowering and fruit development.",
+      "prevention": "Prune for air flow, remove fallen debris, and protect flowers in wet seasons.",
+      "bn": {
+        "disease": "অ্যানথ্রাকনোজ রোগ",
+        "symptoms": "পাতায় গাঢ় বাদামি থেকে কালো অনিয়মিত দাগ, মুকুল কালো হয়ে ঝরে যাওয়া এবং পাকা ফলে কালো বসে যাওয়া দাগ হয়।",
+        "causes": "আক্রান্ত পাতা, ডাল ও মুকুল থেকে বৃষ্টির ছিটায় রেণু ছড়ায়; মুকুল আসার সময় ভেজা আবহাওয়া সবচেয়ে ঝুঁকিপূর্ণ।",
+        "treatment": "আক্রান্ত ডাল ছেঁটে ফেলুন এবং মুকুল আসা ও ফল বড় হওয়ার সময় আমের অ্যানথ্রাকনোজের জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "বাতাস চলাচলের জন্য ডাল ছাঁটাই করুন, ঝরে পড়া অবশিষ্টাংশ সরিয়ে ফেলুন এবং বৃষ্টির মৌসুমে মুকুল রক্ষা করুন।"
+      }
+    },
+    {
+      "plant": "Mango",
+      "disease": "Powdery mildew",
+      "aliases": [
+        "Powdery_mildew"
+      ],
+      "pathogen": "Fungus: Erysiphe quercicola (Oidium mangiferae)",
+      "symptoms": "White powdery growth on young leaves, flower panicles and small fruit; flowers and fruitlets drop.",
+      "causes": "Wind-blown spores; cool nights and dry days during flowering.",
+      "treatment": "Sulphur or other fungicides registered for mango powdery mildew applied at early flowering.",
+      "prevention": "Monitor panicles at flowering and prune to keep the canopy open.",
+      "bn": {
+        "disease": "পাউডারি মিলডিউ (সাদা গুঁড়া রোগ)",
+        "symptoms": "কচি পাতা, মুকুল ও ছোট ফলে সাদা পাউডারের মতো আস্তরণ পড়ে; মুকুল ও গুটি ঝরে যায়।",
+        "causes": "বাতাসে ভাসমান রেণু; মুকুল আসার সময় ঠান্ডা রাত ও শুকনো দিন সহায়ক।",
+        "treatment": "মুকুল আসার শুরুতে সালফার বা আমের পাউডারি মিলডিউর জন্য অনুমোদিত অন্য ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "মুকুল আসার সময় মুকুল পর্যবেক্ষণ করুন এবং গাছের ভেতর খোলা রাখতে ছাঁটাই করুন।"
+      }
+    },
+    {
+      "plant": "Mango",
+      "disease": "Bacterial canker",
+      "aliases": [
+        "Bacterial black spot",
+        "Bacterial_canker",
+        "Black spot"
+      ],
+      "pathogen": "Bacterium: Xanthomonas citri pv. mangiferaeindicae",
+      "symptoms": "Small, angular, water-soaked spots that become raised, black and cracked, often with a yellow halo; cankers on fruit and twigs.",
+      "causes": "Spread by wind-driven rain and wounds; infected planting material.",
+      "treatment": "Remove infected parts and use copper-based sprays registered locally.",
+      "prevention": "Use clean planting material, windbreaks, and avoid wounding.",
+      "bn": {
+        "disease": "ব্যাকটেরিয়াজনিত ক্যাংকার (কালো দাগ)",
+        "symptoms": "ছোট, কৌণিক, পানিভেজা দাগ হয় যা উঁচু, কালো ও ফাটা হয়ে যায়, প্রায়ই হলুদ বলয়সহ; ফল ও ডালে ক্যাংকার হয়।",
+        "causes": "বাতাসসহ বৃষ্টি ও ক্ষতের মাধ্যমে এবং আক্রান্ত চারার মাধ্যমে ছড়ায়।",
+        "treatment": "আক্রান্ত অংশ সরিয়ে ফেলুন এবং স্থানীয়ভাবে অনুমোদিত কপারভিত্তিক স্প্রে ব্যবহার করুন।",
+        "prevention": "রোগমুক্ত চারা ব্যবহার করুন, বায়ুরোধী বেড়া দিন এবং গাছে আঘাত এড়িয়ে চলুন।"
+      }
+    },
+    {
+      "plant": "Mango",
+      "disease": "Sooty mould",
+      "aliases": [
+        "Sooty mold",
+        "Sooty_mould",
+        "Sooty_Mould"
+      ],
+      "pathogen": "Fungi: Capnodium and related species growing on insect honeydew",
+      "symptoms": "Black, soot-like coating on the leaf surface that can be rubbed off.",
+      "causes": "Honeydew from sap-sucking insects such as mango hoppers, scales and mealybugs.",
+      "treatment": "Control the sap-sucking insects; the mould then weathers away.",
+      "prevention": "Monitor and manage hoppers, scales and mealybugs.",
+      "bn": {
+        "disease": "শুটি মোল্ড (ঝুল রোগ)",
+        "symptoms": "পাতার উপরে কালো, ঝুলের মতো আস্তরণ পড়ে যা ঘষলে উঠে যায়।",
+        "causes": "আমের হপার (ফুদকি পোকা), স্কেল পোকা ও মিলিবাগের মতো রস চোষা পোকার নিঃসৃত মধুরসে ছত্রাক জন্মায়।",
+        "treatment": "রস চোষা পোকা দমন করুন; তাহলে আস্তরণ ধীরে ধীরে উঠে যাবে।",
+        "prevention": "হপার, স্কেল পোকা ও মিলিবাগ পর্যবেক্ষণ ও নিয়ন্ত্রণ করুন।"
+      }
+    },
+    {
+      "plant": "Mango",
+      "disease": "Die back",
+      "aliases": [
+        "Dieback",
+        "Die_back"
+      ],
+      "pathogen": "Fungus: Lasiodiplodia theobromae",
+      "symptoms": "Twigs dry from the tip backward, leaves turn brown and fall, and internal wood is discoloured.",
+      "causes": "Fungus enters through wounds, often in stressed trees.",
+      "treatment": "Prune several centimetres below the infected part and protect cuts as advised locally.",
+      "prevention": "Keep trees healthy, avoid wounds, and sanitise pruning tools.",
+      "bn": {
+        "disease": "আগা মরা রোগ (ডাইব্যাক)",
+        "symptoms": "ডাল আগা থেকে পেছনের দিকে শুকিয়ে যায়, পাতা বাদামি হয়ে ঝরে এবং ভেতরের কাঠ বিবর্ণ হয়।",
+        "causes": "ছত্রাকটি ক্ষতস্থান দিয়ে ঢোকে, প্রায়ই দুর্বল গাছে।",
+        "treatment": "আক্রান্ত অংশের কয়েক সেন্টিমিটার নিচ থেকে ছেঁটে ফেলুন এবং স্থানীয় পরামর্শ অনুযায়ী কাটা অংশ রক্ষা করুন (যেমন বোর্দো পেস্ট)।",
+        "prevention": "গাছ সুস্থ রাখুন, ক্ষত এড়িয়ে চলুন এবং ছাঁটাইয়ের যন্ত্র জীবাণুমুক্ত করুন।"
+      }
+    },
+    {
+      "plant": "Mango",
+      "disease": "Cutting weevil",
+      "aliases": [
+        "Cutting_Weevil",
+        "Leaf cutting weevil"
+      ],
+      "pathogen": "Pest (insect): mango leaf-cutting weevil (Deporaus marginatus)",
+      "symptoms": "Tender young leaves are cut cleanly near the base as if with scissors; cut leaves fall to the ground.",
+      "causes": "Adult weevils lay eggs in new flush leaves and then cut them off.",
+      "treatment": "Collect and destroy fallen cut leaves; use a locally registered insecticide on new flush if damage is severe.",
+      "prevention": "Remove fallen leaves regularly during flushing and monitor young flushes.",
+      "bn": {
+        "disease": "পাতা কাটা উইভিল পোকা",
+        "symptoms": "কচি নতুন পাতা গোড়ার কাছে কাঁচি দিয়ে কাটার মতো পরিষ্কারভাবে কাটা থাকে; কাটা পাতা মাটিতে পড়ে থাকে।",
+        "causes": "পূর্ণবয়স্ক উইভিল নতুন কুশির পাতায় ডিম পাড়ে এবং পরে পাতাটি কেটে ফেলে।",
+        "treatment": "মাটিতে পড়া কাটা পাতা সংগ্রহ করে নষ্ট করুন; ক্ষতি বেশি হলে নতুন কুশিতে স্থানীয়ভাবে অনুমোদিত কীটনাশক ব্যবহার করুন।",
+        "prevention": "নতুন পাতা গজানোর সময় নিয়মিত ঝরা পাতা সরিয়ে ফেলুন এবং কচি কুশি পর্যবেক্ষণ করুন।"
+      }
+    },
+    {
+      "plant": "Mango",
+      "disease": "Gall midge",
+      "aliases": [
+        "Gall_Midge",
+        "Leaf gall midge"
+      ],
+      "pathogen": "Pest (insect): mango gall midges (Procontarinia spp.)",
+      "symptoms": "Many small, raised, wart-like galls on leaves; leaves may distort and drop early.",
+      "causes": "Tiny midge larvae develop inside the leaf tissue.",
+      "treatment": "Prune and destroy heavily galled shoots; use locally registered control at new flush if needed.",
+      "prevention": "Monitor new flushes, keep the orchard floor clean, and plough the soil under trees where advised to disturb pupae.",
+      "bn": {
+        "disease": "পাতার গল মাছি (গুটি পোকা)",
+        "symptoms": "পাতায় অনেক ছোট, উঁচু, আঁচিলের মতো গুটি হয়; পাতা বিকৃত হয়ে আগেভাগে ঝরে যেতে পারে।",
+        "causes": "ক্ষুদ্র মাছির কীড়া পাতার টিস্যুর ভেতরে বড় হয়।",
+        "treatment": "বেশি গুটিযুক্ত ডগা ছেঁটে নষ্ট করুন; প্রয়োজনে নতুন কুশিতে স্থানীয়ভাবে অনুমোদিত দমন ব্যবস্থা নিন।",
+        "prevention": "নতুন কুশি পর্যবেক্ষণ করুন, বাগানের মাটি পরিষ্কার রাখুন এবং পরামর্শ অনুযায়ী গাছের নিচের মাটি চাষ করে পুত্তলি নষ্ট করুন।"
+      }
+    },
+    {
+      "plant": "Banana",
+      "disease": "Black Sigatoka",
+      "aliases": [
+        "Black sigatoka",
+        "Black_sigatoka",
+        "Sigatoka"
+      ],
+      "pathogen": "Fungus: Pseudocercospora fijiensis",
+      "symptoms": "Small reddish-brown streaks parallel to leaf veins that become black spots with grey centres; leaves die early, reducing fruit size.",
+      "causes": "Spores spread by wind and rain in warm, humid conditions.",
+      "treatment": "Remove infected leaves and apply fungicides registered for Sigatoka, rotating groups.",
+      "prevention": "De-leaf regularly, improve drainage and spacing, and use tolerant varieties.",
+      "bn": {
+        "disease": "কালো সিগাটোকা রোগ",
+        "symptoms": "পাতার শিরা বরাবর ছোট লালচে-বাদামি রেখা হয় যা ধূসর মাঝখানসহ কালো দাগে পরিণত হয়; পাতা আগেভাগে মরে, ফলে কলার আকার ছোট হয়।",
+        "causes": "গরম ও আর্দ্র অবস্থায় বাতাস ও বৃষ্টিতে রেণু ছড়ায়।",
+        "treatment": "আক্রান্ত পাতা কেটে ফেলুন এবং সিগাটোকার জন্য অনুমোদিত ছত্রাকনাশক গ্রুপ বদলে প্রয়োগ করুন।",
+        "prevention": "নিয়মিত মরা ও আক্রান্ত পাতা কাটুন, পানি নিষ্কাশন ও দূরত্ব ঠিক রাখুন এবং সহনশীল জাত ব্যবহার করুন।"
+      }
+    },
+    {
+      "plant": "Banana",
+      "disease": "Yellow Sigatoka",
+      "aliases": [
+        "Yellow sigatoka",
+        "Yellow_sigatoka"
+      ],
+      "pathogen": "Fungus: Pseudocercospora musae",
+      "symptoms": "Pale yellow streaks that become brown oval spots with grey centres and yellow halos.",
+      "causes": "Spores spread by wind and rain in humid conditions.",
+      "treatment": "Remove infected leaves; apply fungicides registered for Sigatoka if needed.",
+      "prevention": "Regular de-leafing, good spacing and drainage.",
+      "bn": {
+        "disease": "হলুদ সিগাটোকা রোগ",
+        "symptoms": "ফ্যাকাশে হলুদ রেখা হয় যা ধূসর মাঝখান ও হলুদ বলয়সহ বাদামি ডিম্বাকার দাগে পরিণত হয়।",
+        "causes": "আর্দ্র অবস্থায় বাতাস ও বৃষ্টিতে রেণু ছড়ায়।",
+        "treatment": "আক্রান্ত পাতা কেটে ফেলুন; প্রয়োজনে সিগাটোকার জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "নিয়মিত পাতা ছাঁটাই, সঠিক দূরত্ব ও পানি নিষ্কাশন নিশ্চিত করুন।"
+      }
+    },
+    {
+      "plant": "Banana",
+      "disease": "Fusarium wilt (Panama disease)",
+      "aliases": [
+        "Panama disease",
+        "Fusarium wilt",
+        "Fusarium_wilt"
+      ],
+      "pathogen": "Fungus: Fusarium oxysporum f. sp. cubense",
+      "symptoms": "Older leaves yellow from the edges and collapse at the stalk, hanging around the pseudostem; internal reddish-brown vascular discolouration.",
+      "causes": "Soil-borne fungus that persists for decades; spread by infected suckers, soil, water and tools.",
+      "treatment": "No cure. Destroy infected plants and do not move soil or plants from infected sites.",
+      "prevention": "Plant disease-free tissue-culture plants and resistant varieties, and follow strict farm hygiene and quarantine.",
+      "bn": {
+        "disease": "পানামা রোগ (ফিউজেরিয়াম উইল্ট)",
+        "symptoms": "পুরনো পাতা কিনারা থেকে হলুদ হয়ে বোঁটার কাছে ভেঙে ভুয়া কাণ্ডের চারপাশে ঝুলে পড়ে; ভেতরের নালিতে লালচে-বাদামি বিবর্ণতা দেখা যায়।",
+        "causes": "মাটিবাহিত ছত্রাক যা কয়েক দশক টিকে থাকে; আক্রান্ত তেউড়, মাটি, পানি ও যন্ত্রপাতির মাধ্যমে ছড়ায়।",
+        "treatment": "এর কোনো প্রতিকার নেই। আক্রান্ত গাছ নষ্ট করুন এবং আক্রান্ত জায়গা থেকে মাটি বা চারা অন্যত্র সরাবেন না।",
+        "prevention": "রোগমুক্ত টিস্যু কালচার চারা ও প্রতিরোধী জাত লাগান এবং কঠোর খামার পরিচ্ছন্নতা ও সংগনিরোধ মেনে চলুন।"
+      }
+    },
+    {
+      "plant": "Banana",
+      "disease": "Bunchy top",
+      "aliases": [
+        "Banana bunchy top",
+        "BBTV",
+        "Bunchy_top"
+      ],
+      "pathogen": "Virus: Banana bunchy top virus, spread by the banana aphid (Pentalonia nigronervosa)",
+      "symptoms": "Dark green dot-dash ('Morse code') streaks on leaf veins and stalks; new leaves narrow, upright and bunched at the top.",
+      "causes": "Banana aphids and infected planting material.",
+      "treatment": "No cure. Destroy infected plants including corms.",
+      "prevention": "Use virus-free planting material, control aphids and inspect plantations regularly.",
+      "bn": {
+        "disease": "গুচ্ছমাথা রোগ (বাঞ্চি টপ)",
+        "symptoms": "পাতার শিরা ও বোঁটায় গাঢ় সবুজ বিন্দু-রেখা ('মোর্স কোডের মতো') দাগ হয়; নতুন পাতা সরু, খাড়া এবং মাথায় গুচ্ছ হয়ে থাকে।",
+        "causes": "কলার জাবপোকা এবং আক্রান্ত চারার মাধ্যমে ছড়ায়।",
+        "treatment": "এর কোনো প্রতিকার নেই। গোড়াসহ আক্রান্ত গাছ নষ্ট করুন।",
+        "prevention": "ভাইরাসমুক্ত চারা ব্যবহার করুন, জাবপোকা দমন করুন এবং নিয়মিত বাগান পরীক্ষা করুন।"
+      }
+    },
+    {
+      "plant": "Citrus",
+      "disease": "Citrus canker",
+      "aliases": [
+        "Canker",
+        "Citrus_canker"
+      ],
+      "pathogen": "Bacterium: Xanthomonas citri subsp. citri",
+      "symptoms": "Raised, corky, tan to brown lesions with a water-soaked margin and yellow halo on leaves, twigs and fruit.",
+      "causes": "Spread by wind-driven rain; leaf miner damage creates entry points.",
+      "treatment": "Prune infected shoots and apply copper-based sprays registered locally.",
+      "prevention": "Use windbreaks, healthy nursery plants, and control citrus leaf miner.",
+      "bn": {
+        "disease": "সাইট্রাস ক্যাংকার রোগ",
+        "symptoms": "পাতা, ডাল ও ফলে উঁচু, খসখসে, তামাটে থেকে বাদামি দাগ হয়, কিনারা পানিভেজা ও চারপাশে হলুদ বলয় থাকে।",
+        "causes": "বাতাসসহ বৃষ্টিতে ছড়ায়; লিফ মাইনার পোকার ক্ষত দিয়ে জীবাণু ঢোকে।",
+        "treatment": "আক্রান্ত ডগা ছেঁটে ফেলুন এবং স্থানীয়ভাবে অনুমোদিত কপারভিত্তিক স্প্রে প্রয়োগ করুন।",
+        "prevention": "বায়ুরোধী বেড়া দিন, সুস্থ চারা ব্যবহার করুন এবং লিফ মাইনার পোকা দমন করুন।"
+      }
+    },
+    {
+      "plant": "Guava",
+      "disease": "Anthracnose",
+      "aliases": [],
+      "pathogen": "Fungus: Colletotrichum spp. (C. gloeosporioides, C. psidii)",
+      "symptoms": "Dark brown to black sunken spots on leaves and fruit; twig dieback.",
+      "causes": "Rain splash and humid weather spread spores from infected twigs and fruit.",
+      "treatment": "Remove infected parts and apply fungicides registered for guava anthracnose.",
+      "prevention": "Prune for air flow, remove fallen fruit and debris.",
+      "bn": {
+        "disease": "অ্যানথ্রাকনোজ রোগ",
+        "symptoms": "পাতা ও ফলে গাঢ় বাদামি থেকে কালো বসে যাওয়া দাগ হয়; ডালের আগা মরে যায়।",
+        "causes": "আক্রান্ত ডাল ও ফল থেকে বৃষ্টির ছিটা ও আর্দ্র আবহাওয়ায় রেণু ছড়ায়।",
+        "treatment": "আক্রান্ত অংশ সরিয়ে ফেলুন এবং পেয়ারার অ্যানথ্রাকনোজের জন্য অনুমোদিত ছত্রাকনাশক প্রয়োগ করুন।",
+        "prevention": "বাতাস চলাচলের জন্য ছাঁটাই করুন, ঝরা ফল ও অবশিষ্টাংশ সরিয়ে ফেলুন।"
+      }
+    },
+    {
+      "plant": "Guava",
+      "disease": "Wilt",
+      "aliases": [
+        "Guava wilt"
+      ],
+      "pathogen": "Soil-borne fungi, mainly Fusarium spp. (also Nalanthamala psidii)",
+      "symptoms": "Leaves turn yellow, then reddish and drop; branches wilt and the tree can die.",
+      "causes": "Soil-borne fungi entering roots, favoured by waterlogging and root injury.",
+      "treatment": "No reliable cure; remove and destroy dead trees and the surrounding infected soil.",
+      "prevention": "Improve drainage, avoid root wounding, use healthy planting material and organic matter.",
+      "bn": {
+        "disease": "ঢলে পড়া রোগ (উইল্ট)",
+        "symptoms": "পাতা হলুদ, পরে লালচে হয়ে ঝরে যায়; ডাল নেতিয়ে পড়ে এবং গাছ মরে যেতে পারে।",
+        "causes": "মাটিবাহিত ছত্রাক শিকড় দিয়ে ঢোকে; জলাবদ্ধতা ও শিকড়ে আঘাতে বাড়ে।",
+        "treatment": "নির্ভরযোগ্য প্রতিকার নেই; মরা গাছ ও আশেপাশের আক্রান্ত মাটি সরিয়ে নষ্ট করুন।",
+        "prevention": "পানি নিষ্কাশন ভালো করুন, শিকড়ে আঘাত এড়িয়ে চলুন, সুস্থ চারা ও জৈব সার ব্যবহার করুন।"
+      }
+    },
+    {
+      "plant": "Guava",
+      "disease": "Algal leaf spot (Red rust)",
+      "aliases": [
+        "Red rust",
+        "Algal leaf spot",
+        "Red_rust"
+      ],
+      "pathogen": "Alga: Cephaleuros virescens",
+      "symptoms": "Round, raised, rust-orange to reddish velvety spots on leaves, sometimes on fruit.",
+      "causes": "Warm, humid weather and poor air circulation.",
+      "treatment": "Copper-based sprays registered locally and removal of infected leaves.",
+      "prevention": "Prune for air flow and avoid prolonged leaf wetness.",
+      "bn": {
+        "disease": "শৈবালজনিত পাতা দাগ (লাল মরিচা)",
+        "symptoms": "পাতায়, কখনো ফলে, গোল, উঁচু, মরিচা-কমলা থেকে লালচে মখমলের মতো দাগ হয়।",
+        "causes": "গরম, আর্দ্র আবহাওয়া এবং বাতাস চলাচল কম থাকলে হয়।",
+        "treatment": "স্থানীয়ভাবে অনুমোদিত কপারভিত্তিক স্প্রে দিন এবং আক্রান্ত পাতা সরিয়ে ফেলুন।",
+        "prevention": "বাতাস চলাচলের জন্য ছাঁটাই করুন এবং দীর্ঘ সময় পাতা ভেজা থাকা এড়িয়ে চলুন।"
+      }
+    }
+  ]
+}
